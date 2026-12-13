@@ -1,0 +1,1277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Detailed interactive Class 12 CBSE Chemistry syllabus completion checklist — 10 chapters, topic by topic.">
+<link rel="icon" href="data:,">
+<title>Class 12 CBSE Chemistry Syllabus Checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05080a; --bg2:#081014; --card:rgba(13,22,26,.78); --card2:rgba(17,29,34,.9);
+  --line:rgba(148,210,199,.16); --line2:rgba(148,210,199,.32);
+  --ink:#eef7f3; --muted:#a7bcb4; --faint:#7d938a;
+  --teal:#2ee6b8; --teal2:#19b8d6; --violet:#9b7bff; --gold:#ffc94d; --rose:#ff7a9c;
+  --radius:20px; --dock-h:58px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.5; overflow-x:hidden;
+  padding-bottom:calc(var(--dock-h) + 34px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+}
+::selection{background:rgba(46,230,184,.35)}
+a{color:var(--teal)}
+button,input{font:inherit}
+button{min-height:40px;cursor:pointer}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:8px}
+
+/* ---------- vgpu / motion-bits backdrop ---------- */
+#particles{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.85}
+.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.aurora::before,.aurora::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+.aurora::before{width:62vw;height:62vw;min-width:420px;min-height:420px;left:-18vw;top:-26vw;
+  background:radial-gradient(circle at 35% 35%,rgba(46,230,184,.55),rgba(25,184,214,.18) 55%,transparent 72%);
+  animation:drift1 22s ease-in-out infinite alternate}
+.aurora::after{width:56vw;height:56vw;min-width:380px;min-height:380px;right:-16vw;top:8vh;
+  background:radial-gradient(circle at 60% 40%,rgba(155,123,255,.5),rgba(255,201,77,.14) 58%,transparent 74%);
+  animation:drift2 26s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(9vw,7vh) scale(1.12)}}
+@keyframes drift2{to{transform:translate(-8vw,10vh) scale(1.08)}}
+.grid-overlay{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(148,210,199,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,210,199,.045) 1px,transparent 1px);
+  background-size:54px 54px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%)}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:26px 18px 10px}
+
+/* ---------- hero ---------- */
+.hero{padding:22px 4px 8px}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:0 0 12px}
+h1{font-family:"Sora",sans-serif;font-size:clamp(2rem,5.6vw,3.55rem);line-height:1.06;font-weight:800;margin:0 0 14px;letter-spacing:-.02em;max-width:16ch}
+h1 .grad{background:linear-gradient(92deg,var(--teal),var(--teal2) 45%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{color:var(--muted);font-size:1.02rem;max-width:68ch;margin:0 0 8px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;color:var(--muted);font-size:.9rem}
+.legend b{color:var(--ink)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.06em;
+  padding:2px 8px;border-radius:999px;vertical-align:2px;white-space:nowrap}
+.tag.e{color:#06251c;background:var(--teal)}
+.tag.s{color:var(--gold);border:1px solid rgba(255,201,77,.55);background:rgba(255,201,77,.08)}
+
+/* ---------- dashboard ---------- */
+.dash{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;backdrop-filter:blur(14px);position:relative;overflow:hidden}
+.dash::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(520px circle at var(--mx,18%) var(--my,0%),rgba(46,230,184,.13),transparent 62%)}
+.dash-top{display:flex;gap:26px;align-items:center;flex-wrap:wrap;position:relative}
+.ringbox{position:relative;width:148px;height:148px;flex:0 0 auto}
+.ringbox svg{transform:rotate(-90deg);width:100%;height:100%;display:block}
+.ring-bg{fill:none;stroke:rgba(148,210,199,.16);stroke-width:11}
+.ring-fg{fill:none;stroke:url(#ringGrad);stroke-width:11;stroke-linecap:round;transition:stroke-dashoffset .7s cubic-bezier(.22,1,.36,1)}
+.ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-label .pct{font-family:"Sora",sans-serif;font-size:2.15rem;font-weight:800;line-height:1}
+.ring-label .cap{font-size:.72rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:5px}
+.stats{flex:1 1 420px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:rgba(5,10,12,.5);border:1px solid var(--line);border-radius:14px;padding:14px 15px}
+.stat .num{font-family:"JetBrains Mono",monospace;font-size:1.28rem;font-weight:700;line-height:1.15}
+.stat .lbl{color:var(--muted);font-size:.8rem;margin-top:4px}
+.bar-track{margin-top:20px;height:14px;border-radius:999px;background:rgba(148,210,199,.13);overflow:hidden;position:relative}
+.bar-fill{height:100%;width:0%;border-radius:999px;
+  background:linear-gradient(90deg,var(--teal),var(--teal2),var(--violet));
+  box-shadow:0 0 18px rgba(46,230,184,.55);transition:width .7s cubic-bezier(.22,1,.36,1)}
+.bar-note{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.87rem;margin-top:9px}
+.bar-note strong{color:var(--ink)}
+
+/* ---------- toolbar ---------- */
+.toolbar{position:sticky;top:10px;z-index:20;margin-top:18px;background:rgba(7,14,17,.88);
+  border:1px solid var(--line);border-radius:16px;padding:12px;backdrop-filter:blur(16px)}
+.toolbar-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1 1 220px;display:flex;align-items:center;gap:9px;background:rgba(5,10,12,.65);
+  border:1px solid var(--line);border-radius:12px;padding:0 13px;min-height:44px}
+.search svg{flex:0 0 auto;opacity:.7}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--ink);min-height:42px;outline:none}
+.search input::placeholder{color:var(--faint)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{background:rgba(148,210,199,.07);color:var(--muted);border:1px solid var(--line);
+  border-radius:999px;padding:8px 15px;font-weight:700;font-size:.88rem;transition:all .2s}
+.seg button:hover,.btn:hover{color:var(--ink);border-color:var(--line2)}
+.seg button[aria-pressed="true"]{background:var(--teal);color:#06251c;border-color:var(--teal)}
+.btn.danger{color:var(--rose);border-color:rgba(255,122,156,.4)}
+.btn.danger:hover{background:rgba(255,122,156,.12);color:#ffb3c6}
+.toolbar-row + .toolbar-row{margin-top:10px}
+.save-note{color:var(--faint);font-size:.83rem;margin:10px 2px 0}
+.save-note strong{color:var(--muted)}
+
+/* ---------- chapters ---------- */
+.chapter{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  backdrop-filter:blur(12px);overflow:hidden;position:relative;scroll-margin-top:128px}
+.chapter::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(560px circle at var(--mx,50%) var(--my,0%),hsla(var(--hue,165),90%,62%,.12),transparent 62%)}
+.chapter:hover::before{opacity:1}
+.chapter.done{border-color:rgba(46,230,184,.55)}
+.ch-head{position:relative;padding:20px 22px 16px}
+.ch-head-main{display:flex;gap:16px;align-items:flex-start}
+.ch-num{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.95rem;color:#06251c;
+  background:linear-gradient(140deg,hsl(var(--hue,165),88%,62%),hsl(calc(var(--hue,165) + 42),85%,58%));
+  width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+  box-shadow:0 6px 22px hsla(var(--hue,165),90%,55%,.35)}
+.ch-titlebox{flex:1;min-width:0}
+.ch-titlebox h2{font-family:"Sora",sans-serif;font-size:clamp(1.25rem,3vw,1.6rem);margin:2px 0 5px;line-height:1.2;letter-spacing:-.01em}
+.ch-focus{color:var(--muted);font-size:.93rem;margin:0;max-width:72ch}
+.ch-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.pill{font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:700;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:rgba(5,10,12,.45)}
+.pill b{color:var(--ink)}
+.pill.count{color:var(--teal);border-color:rgba(46,230,184,.45)}
+.ch-actions{display:flex;gap:7px;flex-wrap:wrap;flex:0 0 auto}
+.mini-btn{background:rgba(148,210,199,.07);color:var(--muted);border:1px solid var(--line);border-radius:999px;
+  padding:7px 13px;font-size:.82rem;font-weight:700;min-height:38px;transition:all .2s}
+.mini-btn:hover{color:var(--ink);border-color:var(--line2)}
+.ch-bar{height:8px;border-radius:999px;background:rgba(148,210,199,.13);overflow:hidden;margin-top:16px}
+.ch-bar-fill{height:100%;width:0%;border-radius:999px;transition:width .6s cubic-bezier(.22,1,.36,1);
+  background:linear-gradient(90deg,hsl(var(--hue,165),88%,58%),hsl(calc(var(--hue,165) + 42),85%,60%))}
+.ch-body{position:relative;padding:4px 22px 20px}
+.chapter.collapsed .ch-body{display:none}
+.group{margin-top:18px}
+.group h3{font-family:"Sora",sans-serif;font-size:.98rem;margin:0 0 4px;color:var(--ink);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.group h3 .g-count{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--faint);font-weight:700}
+.items{list-style:none;margin:6px 0 0;padding:0}
+.item label{display:flex;gap:12px;align-items:flex-start;padding:9px 10px;border-radius:11px;cursor:pointer;min-height:44px;transition:background .18s}
+.item label:hover{background:rgba(148,210,199,.06)}
+.item input[type="checkbox"]{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:23px;height:23px;margin-top:1px;
+  border:2px solid rgba(148,210,199,.5);border-radius:7px;background:rgba(5,10,12,.55);cursor:pointer;position:relative;transition:all .18s}
+.item input[type="checkbox"]:hover{border-color:var(--teal)}
+.item input[type="checkbox"]:checked{background:var(--teal);border-color:var(--teal);box-shadow:0 0 12px rgba(46,230,184,.5)}
+.item input[type="checkbox"]:checked::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:12px;
+  border:solid #06251c;border-width:0 3px 3px 0;transform:rotate(43deg)}
+.item .txt{flex:1;color:#d9e8e1;font-size:.96rem}
+.item.done .txt{color:var(--faint);text-decoration:line-through;text-decoration-color:rgba(46,230,184,.65);text-decoration-thickness:1.5px}
+.item .tag{margin-top:3px}
+.empty{display:none;margin-top:22px;text-align:center;color:var(--muted);border:1px dashed var(--line2);
+  border-radius:var(--radius);padding:38px 20px;background:rgba(8,16,20,.6)}
+.empty.show{display:block}
+footer{color:var(--faint);font-size:.86rem;text-align:center;padding:30px 12px 6px;max-width:72ch;margin:0 auto}
+
+/* ---------- dock ---------- */
+.dock{position:fixed;left:50%;transform:translateX(-50%);z-index:30;
+  bottom:calc(12px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  width:min(640px,calc(100vw - 16px));display:flex;gap:2px;padding:7px;
+  background:rgba(7,14,17,.9);border:1px solid var(--line2);border-radius:18px;backdrop-filter:blur(18px);
+  box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.dock button{flex:1;min-width:0;min-height:44px;border:0;border-radius:12px;background:transparent;color:var(--muted);
+  font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.86rem;position:relative;transition:all .2s;padding:4px 0}
+.dock button:hover{color:var(--ink);background:rgba(148,210,199,.1)}
+.dock button.active{color:#06251c;background:var(--teal)}
+.dock button .dot{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:var(--gold);display:none}
+.dock button.partial .dot{display:block}
+.dock button.complete{color:var(--teal)}
+.dock button.complete.active{color:#06251c}
+
+/* ---------- modal + toast ---------- */
+.modal-back{position:fixed;inset:0;z-index:50;background:rgba(2,5,6,.72);backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;padding:18px}
+.modal-back.show{display:flex}
+.modal{background:var(--card2);border:1px solid var(--line2);border-radius:18px;padding:24px;max-width:430px;width:100%}
+.modal h2{font-family:"Sora",sans-serif;margin:0 0 10px;font-size:1.25rem}
+.modal p{color:var(--muted);margin:0 0 20px}
+.modal-btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.btn.solid{background:var(--teal);color:#06251c;border-color:var(--teal)}
+.btn.solid-red{background:var(--rose);color:#2b0712;border-color:var(--rose)}
+.toast{position:fixed;left:50%;transform:translate(-50%,16px);z-index:60;opacity:0;pointer-events:none;
+  bottom:calc(var(--dock-h) + 26px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  background:rgba(9,20,23,.95);border:1px solid rgba(46,230,184,.5);color:var(--ink);
+  padding:11px 18px;border-radius:999px;font-weight:700;font-size:.9rem;transition:all .3s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:760px){
+  .wrap{padding:18px 12px 6px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .dash{padding:18px 15px}
+  .dash-top{justify-content:center}
+  .ringbox{width:128px;height:128px}
+  .ch-head{padding:17px 15px 13px}
+  .ch-body{padding:2px 12px 16px}
+  .ch-head-main{flex-wrap:wrap}
+  .ch-actions{width:100%}
+  .ch-actions .mini-btn{flex:1}
+  .item .txt{font-size:.93rem}
+  .toolbar{top:6px}
+  .chapter{scroll-margin-top:196px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  #particles,.aurora,.grid-overlay,.dock,.toolbar,.toast,.modal-back,.ch-actions{display:none !important}
+  body{background:#fff;color:#111;padding-bottom:0}
+  .chapter,.dash{background:#fff;border-color:#ccc;break-inside:avoid}
+  .chapter.collapsed .ch-body{display:block}
+  .item .txt,.ch-focus,.lede,.legend{color:#222}
+  h1 .grad{color:#111;-webkit-text-fill-color:#111}
+}
+</style>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">CBSE Class 12 · Chemistry · Board Revision Tracker</p>
+    <h1>Tick the syllabus. <span class="grad">Own the paper.</span></h1>
+    <p class="lede">Every chapter of the current CBSE / NCERT Class 12 Chemistry syllabus, broken into broad topics and detailed subtopics — concepts, formulas, derivations, named reactions, mechanisms, numericals, distinguishing tests and the exceptions examiners love. Tick each subtopic only when you can recall and apply it without looking.</p>
+    <div class="legend">
+      <span><span class="tag e">ESSENTIAL</span> <b>Board core</b> — finish these first, in every chapter.</span>
+      <span><span class="tag s">SUPPLEMENTARY</span> <b>Revision stretch</b> — exceptions, extra conversions and drill work for full marks.</span>
+    </div>
+  </header>
+
+  <section class="dash reveal" id="dash" aria-label="Overall progress">
+    <div class="dash-top">
+      <div class="ringbox">
+        <svg width="148" height="148" viewBox="0 0 148 148" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2ee6b8"/><stop offset="55%" stop-color="#19b8d6"/><stop offset="100%" stop-color="#9b7bff"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring-bg" cx="74" cy="74" r="62"></circle>
+          <circle class="ring-fg" id="ringFg" cx="74" cy="74" r="62"></circle>
+        </svg>
+        <div class="ring-label"><span class="pct" id="overallPct">0%</span><span class="cap">Complete</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num" id="statDone">0 / 0</div><div class="lbl">Subtopics completed</div></div>
+        <div class="stat"><div class="num" id="statEssential">0 / 0</div><div class="lbl">Essential subtopics done</div></div>
+        <div class="stat"><div class="num" id="statChapters">0 / 10</div><div class="lbl">Chapters fully finished</div></div>
+        <div class="stat"><div class="num" id="statTime">—</div><div class="lbl">Suggested study time left*</div></div>
+      </div>
+    </div>
+    <div class="bar-track" role="progressbar" aria-label="Overall syllabus completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barTrack">
+      <div class="bar-fill" id="barFill"></div>
+    </div>
+    <div class="bar-note">
+      <span id="barMsg"><strong>Start with Chapter 1.</strong> One honest tick at a time.</span>
+      <span>*First-pass estimate: NCERT + examples + PYQs. Revision rounds run far faster.</span>
+    </div>
+  </section>
+
+  <div class="toolbar" role="region" aria-label="Checklist controls">
+    <div class="toolbar-row">
+      <label class="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a7bcb4" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input type="search" id="searchInput" placeholder="Search a topic — e.g. Nernst, aldol, SN1…" aria-label="Search subtopics">
+      </label>
+      <div class="seg" id="filterSeg" role="group" aria-label="Filter subtopics">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="E" aria-pressed="false">Essential</button>
+        <button type="button" data-filter="S" aria-pressed="false">Supplementary</button>
+        <button type="button" data-filter="remaining" aria-pressed="false">Remaining</button>
+        <button type="button" data-filter="done" aria-pressed="false">Done</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <button type="button" class="btn" id="expandBtn">Expand all</button>
+      <button type="button" class="btn" id="collapseBtn">Collapse all</button>
+      <button type="button" class="btn" id="exportBtn">Export progress</button>
+      <button type="button" class="btn" id="importBtn">Import progress</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+      <button type="button" class="btn" id="copyBtn">Copy summary</button>
+      <button type="button" class="btn danger" id="resetBtn">Reset progress</button>
+    </div>
+    <p class="save-note"><strong>Your ticks auto-save</strong> in this browser and come back when you reload. Use <strong>Export progress</strong> to back them up or move them to another device, and <strong>Import progress</strong> to restore that file anywhere.</p>
+  </div>
+
+  <main id="chapters"></main>
+  <div class="empty" id="emptyState">
+    <p style="margin:0 0 6px;font-weight:800;color:var(--ink)">Nothing matches that filter.</p>
+    <p style="margin:0">Try a different search word, or switch the filter back to “All”.</p>
+  </div>
+
+  <footer>
+    Built on the current rationalised NCERT Class 12 Chemistry textbook and CBSE syllabus — deleted / out-of-syllabus topics are excluded.
+    Chapter marks shown are the usual approximate CBSE theory weightage (70-mark paper) and can shift slightly year to year.
+    Suggested times assume a first proper pass with NCERT examples, in-text questions, exercises and previous-year questions.
+  </footer>
+</div>
+
+<nav class="dock" id="dock" aria-label="Jump to chapter"></nav>
+
+<div class="modal-back" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+  <div class="modal">
+    <h2 id="resetTitle">Reset all progress?</h2>
+    <p id="resetText">Every tick in all 10 chapters will be cleared. Export your progress first if you want a backup.</p>
+    <div class="modal-btns">
+      <button type="button" class="btn" id="resetCancel">Keep my ticks</button>
+      <button type="button" class="btn solid-red" id="resetConfirm">Yes, reset everything</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* E = Essential (board core) · S = Supplementary (revision stretch) */
+var CHAPTERS = [
+{title:"Solutions", time:"10–12 hrs", hours:11, marks:7, hue:165,
+ focus:"Concentration terms, Raoult’s law and the four colligative properties — the most numerical-heavy opening chapter. Formula fluency here is free marks.",
+ groups:[
+  {name:"Types of solutions & concentration terms", items:[
+   ["Solution, solute, solvent; types of solutions with examples (gas/liquid/solid in liquid etc.)","E"],
+   ["Mass percentage (w/w) and volume percentage (v/v) — definition, formula, numericals","E"],
+   ["Mass by volume percentage (w/v) and parts per million (ppm) — where ppm is used","E"],
+   ["Mole fraction χ — definition, χA + χB = 1, numericals from mass / moles","E"],
+   ["Molarity M = moles of solute / litre of solution; effect of temperature on molarity","E"],
+   ["Molality m = moles of solute / kg of solvent; why molality is temperature-independent","E"],
+   ["Converting between concentration terms (e.g. molarity ↔ molality using density)","S"],
+   ["Dilution problems M₁V₁ = M₂V₂ and mixing-of-solutions numericals","S"]]},
+  {name:"Solubility & Henry’s law", items:[
+   ["Solubility of a solid in a liquid — effect of temperature (endothermic vs exothermic dissolution)","E"],
+   ["Solubility of a gas in a liquid — effect of temperature and pressure","E"],
+   ["Henry’s law: p = KH·χ — statement, KH meaning, higher KH = lower solubility","E"],
+   ["Henry’s law numericals (CO₂ in soda water, O₂/N₂ in water, bends / scuba diving, altitude anoxia)","E"],
+   ["Limitations of Henry’s law (reacting gases like NH₃, HCl; high pressure)","S"]]},
+  {name:"Vapour pressure & Raoult’s law", items:[
+   ["Vapour pressure of a liquid and factors affecting it","E"],
+   ["Raoult’s law for a volatile solute: pA = pA°·χA, pB = pB°·χB, ptotal = pA + pB","E"],
+   ["Raoult’s law graph (p vs χ) and reading partial / total pressure from it","E"],
+   ["Raoult’s law for a non-volatile solute: relative lowering of vapour pressure","E"],
+   ["(p° − p)/p° = χsolute ≈ nsolute/nsolvent — derivation-free use in numericals","E"],
+   ["Molar mass of solute from relative lowering of vapour pressure","E"],
+   ["Vapour-pressure numericals mixing two volatile liquids (benzene–toluene type)","S"]]},
+  {name:"Ideal & non-ideal solutions, azeotropes", items:[
+   ["Ideal solution: obeys Raoult’s law, ΔHmix = 0, ΔVmix = 0; examples (benzene–toluene, n-hexane–n-heptane)","E"],
+   ["Non-ideal solution — positive deviation: weaker A–B interactions, ΔHmix > 0, ΔVmix > 0 (ethanol–water)","E"],
+   ["Non-ideal solution — negative deviation: stronger A–B interactions, ΔHmix < 0, ΔVmix < 0 (chloroform–acetone, phenol–aniline)","E"],
+   ["Azeotropes — definition; minimum-boiling (ethanol–water, 95%) vs maximum-boiling (HNO₃–water, 68%)","E"],
+   ["Predicting deviation type from the pair of liquids given in a question","S"]]},
+  {name:"Colligative properties", items:[
+   ["Colligative property — definition: depends on number of particles, not their nature; name all four","E"],
+   ["Elevation of boiling point: ΔTb = Kb·m — Kb (molal elevation constant), units K kg mol⁻¹","E"],
+   ["Molar mass from ΔTb: M₂ = Kb·w₂·1000 / (ΔTb·w₁); numericals","E"],
+   ["Depression of freezing point: ΔTf = Kf·m — Kf (molal depression constant), units","E"],
+   ["Molar mass from ΔTf; antifreeze (ethylene glycol) and de-icing salt applications","E"],
+   ["Osmosis and osmotic pressure π — definition; semipermeable membrane","E"],
+   ["π = CRT = (n/V)RT — molar mass from osmotic pressure; why π suits polymers / proteins","E"],
+   ["Isotonic, hypertonic, hypotonic solutions; reverse osmosis and desalination","E"],
+   ["Comparing colligative properties of equimolar solutions (urea vs NaCl vs CaCl₂ ordering)","E"],
+   ["Graph-based questions: vapour-pressure curves and freezing-point depression","S"]]},
+  {name:"Abnormal molar mass & van’t Hoff factor", items:[
+   ["Abnormal molar mass — association gives higher, dissociation gives lower experimental molar mass","E"],
+   ["van’t Hoff factor i = normal molar mass / abnormal molar mass = observed / calculated colligative property","E"],
+   ["Modified formulas: ΔTb = i·Kb·m, ΔTf = i·Kf·m, π = i·CRT, relative lowering with i","E"],
+   ["i for dissociation (NaCl → i≈2, CaCl₂/K₂SO₄ → i≈3) and association (acetic acid in benzene, i≈0.5)","E"],
+   ["Degree of dissociation / association α from i — formula and numericals","E"],
+   ["Mixed numericals: find i, α or molar mass from any one colligative property","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT examples + in-text questions of this chapter, solved without seeing the solution","S"],
+   ["NCERT exercise numericals — all of them, with units written at every step","S"],
+   ["Previous-year questions (2023–2026): colligative + Henry’s law + azeotrope reasoning","S"],
+   ["Assertion–reason and case-based sets on solutions","S"]]}]},
+
+{title:"Electrochemistry", time:"10–12 hrs", hours:11, marks:9, hue:195,
+ focus:"The highest-weightage physical chapter: Nernst equation, conductance and Faraday’s laws. Master the three formula families and this chapter pays out fully.",
+ groups:[
+  {name:"Electrochemical cells & electrode potential", items:[
+   ["Galvanic (voltaic) vs electrolytic cell — energy conversion, sign of anode/cathode, spontaneity","E"],
+   ["Daniell cell: Zn|Zn²⁺||Cu²⁺|Cu — half-reactions, salt bridge functions, cell notation","E"],
+   ["Electrode potential and standard electrode potential E° (1 M, 1 bar, 298 K)","E"],
+   ["Standard hydrogen electrode (SHE) — construction, E° = 0.00 V, why it is the reference","E"],
+   ["Electrochemical series — order of E°red; predicting oxidising / reducing strength","E"],
+   ["E°cell = E°cathode − E°anode; positive E°cell = spontaneous reaction","E"],
+   ["Predicting feasibility / displacement reactions from E° values","E"],
+   ["Writing cell representation and half-reactions for any given redox reaction","S"]]},
+  {name:"Nernst equation, Gibbs energy & equilibrium", items:[
+   ["Nernst equation: Ecell = E°cell − (RT/nF)·ln Q; at 298 K: E°cell − (0.0591/n)·log Q","E"],
+   ["Nernst equation for a single electrode: E = E° − (0.0591/n)·log(1/[Mⁿ⁺])","E"],
+   ["Numericals: Ecell at non-standard concentrations; finding unknown concentration / pH-type setups","E"],
+   ["ΔrG° = −nFE°cell — sign of ΔG° vs spontaneity; numericals","E"],
+   ["Equilibrium constant from E°cell: log Kc = nE°cell/0.0591 at 298 K","E"],
+   ["Relationship chain E°cell ↔ ΔG° ↔ Kc — converting between all three in one question","E"],
+   ["Fuel-cell / concentration-cell style Nernst numericals","S"]]},
+  {name:"Conductance of electrolytic solutions", items:[
+   ["Metallic vs electrolytic conduction; resistance, resistivity ρ, conductivity κ = 1/ρ","E"],
+   ["Cell constant G* = l/A; κ = G* / R — units S m⁻¹ / S cm⁻¹; numericals","E"],
+   ["Molar conductivity Λm = κ×1000 / M (κ in S cm⁻¹, M in mol L⁻¹); units S cm² mol⁻¹","E"],
+   ["Variation of κ and Λm with dilution — strong vs weak electrolyte graphs and reasons","E"],
+   ["Λm vs √c plot for strong electrolytes; extrapolation to Λ°m (limiting molar conductivity)","E"],
+   ["Kohlrausch’s law of independent migration of ions — statement and equation","E"],
+   ["Λ°m of weak electrolyte (CH₃COOH) from Λ°m of strong electrolytes — classic numerical","E"],
+   ["Degree of dissociation α = Λm/Λ°m and Ka of weak acid from conductance","E"],
+   ["Conductivity numericals: κ, Λm, cell constant from given resistance data","S"]]},
+  {name:"Electrolysis & Faraday’s laws", items:[
+   ["Electrolysis — preferential discharge: electrode potential, concentration, nature of electrode","E"],
+   ["Products of electrolysis: molten NaCl, aqueous NaCl, aqueous CuSO₄ (Pt vs Cu electrodes), dilute H₂SO₄","E"],
+   ["Faraday’s first law: w = ZIt; electrochemical equivalent Z = E/F","E"],
+   ["Faraday’s second law: w₁/E₁ = w₂/E₂ for same charge; series-cell numericals","E"],
+   ["Charge calculations: Q = It, 1 F = 96500 C = charge on 1 mol electrons; moles of metal deposited","E"],
+   ["Numericals combining time, current, mass deposited and oxidation state","E"],
+   ["Overpotential idea — why H₂ evolves instead of Na from aqueous NaCl (qualitative)","S"]]},
+  {name:"Batteries, fuel cells & corrosion", items:[
+   ["Primary vs secondary cells — definitions and examples","E"],
+   ["Dry cell (Leclanché): anode, cathode, electrolyte paste, overall reaction, uses/limitations","E"],
+   ["Mercury cell: reactions, constant voltage advantage, uses","E"],
+   ["Lead storage battery: discharge/charge reactions, Pb / PbO₂ electrodes, 38% H₂SO₄, recharging","E"],
+   ["Hydrogen–oxygen fuel cell: half-reactions, efficiency, Apollo / eco-friendly angle","E"],
+   ["Corrosion — rusting mechanism (electrochemical theory), conditions, prevention (galvanisation, cathodic protection, alloys, barrier coatings)","E"],
+   ["Distinguishing primary / secondary / fuel cells in one-mark questions","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT examples + in-text numericals (Nernst, conductance, Faraday) unaided","S"],
+   ["NCERT exercise — full set, especially Kohlrausch and ΔG°/Kc problems","S"],
+   ["Previous-year questions (2023–2026): conductance graphs, electrolysis products, batteries","S"],
+   ["Assertion–reason sets on cells, conductance and corrosion","S"]]}]},
+
+{title:"Chemical Kinetics", time:"8–10 hrs", hours:9, marks:7, hue:265,
+ focus:"Rate law, integrated equations for zero and first order, and Arrhenius. A compact chapter — the graphs and half-life shortcuts are heavily tested.",
+ groups:[
+  {name:"Rate of reaction — basics", items:[
+   ["Rate of reaction — definition; average rate vs instantaneous rate (tangent slope)","E"],
+   ["Rate of disappearance / appearance with stoichiometric coefficients: −(1/a)d[A]/dt = +(1/b)d[B]/dt","E"],
+   ["Units of rate: mol L⁻¹ s⁻¹; calculating rate from concentration–time data","E"],
+   ["Factors affecting rate: concentration, temperature, catalyst, surface area, nature of reactants","E"],
+   ["Rate expression from a balanced equation (gas-phase pressure form: rate ∝ Δp/Δt)","S"]]},
+  {name:"Rate law, order & molecularity", items:[
+   ["Rate law: rate = k[A]ˣ[B]ʸ — rate constant k, its units for different overall orders","E"],
+   ["Order of reaction — sum of powers; can be zero, fractional or negative; determined experimentally","E"],
+   ["Molecularity — 1, 2, 3; applies only to elementary steps; never zero or fractional","E"],
+   ["Order vs molecularity — full comparison table (the favourite theory question)","E"],
+   ["Elementary vs complex reactions; slowest step = rate-determining step","E"],
+   ["Determining order and k from initial-rate data (table method) — numericals","E"],
+   ["Pseudo first-order reactions: hydrolysis of ester / inversion of cane sugar, excess water logic","E"]]},
+  {name:"Integrated rate equations & half-life", items:[
+   ["Zero-order integrated law: [R] = [R]₀ − kt; k units mol L⁻¹ s⁻¹; [R] vs t straight line, slope −k","E"],
+   ["Zero-order half-life: t½ = [R]₀/2k — depends on initial concentration","E"],
+   ["First-order integrated law: k = (2.303/t)·log([R]₀/[R]); ln[R] vs t slope −k","E"],
+   ["First-order half-life: t½ = 0.693/k — independent of initial concentration","E"],
+   ["Graph identification: zero vs first order from [R]–t, ln[R]–t and rate–[R] plots","E"],
+   ["Numericals: % completion time, t½ from k, concentration after time t","E"],
+   ["Gas-phase first-order numericals using pressure (e.g. N₂O₅, SO₂Cl₂ decomposition)","E"],
+   ["Radioactive decay as first-order kinetics — age / remaining-fraction problems","S"]]},
+  {name:"Temperature dependence & Arrhenius equation", items:[
+   ["Effect of temperature: rate roughly doubles per 10 K rise — and why (more energetic collisions)","E"],
+   ["Activation energy Ea and threshold energy; energy-profile diagram with catalyst","E"],
+   ["Arrhenius equation: k = A·e^(−Ea/RT); log k = log A − Ea/(2.303RT)","E"],
+   ["log k vs 1/T graph — slope = −Ea/2.303R, intercept = log A","E"],
+   ["Two-temperature form: log(k₂/k₁) = Ea/2.303R · (1/T₁ − 1/T₂) — numericals","E"],
+   ["Effect of catalyst: lowers Ea, does not change ΔH or equilibrium position","E"]]},
+  {name:"Collision theory", items:[
+   ["Collision theory: effective collisions need proper orientation + energy ≥ Ea","E"],
+   ["Modified Arrhenius: k = P·ZAB·e^(−Ea/RT) — probability / steric factor P","E"],
+   ["Why rate increases with concentration and temperature, in collision-theory language","S"],
+   ["Limitations of collision theory (qualitative)","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT examples + in-text numericals (order, half-life, Arrhenius) unaided","S"],
+   ["NCERT exercise — full set including graph questions","S"],
+   ["Previous-year questions (2023–2026): initial-rate tables, t½, Ea numericals","S"],
+   ["Assertion–reason sets on order, molecularity and catalyst","S"]]}]},
+
+{title:"d- and f-Block Elements", time:"8–10 hrs", hours:9, marks:7, hue:32,
+ focus:"Trend-and-reason chapter: every property is asked as “explain why”. KMnO₄ and K₂Cr₂O₇ reactions plus lanthanoid contraction carry the bulk of the marks.",
+ groups:[
+  {name:"Position & electronic configuration", items:[
+   ["Transition elements — definition (partially filled d-subshell in atom or common ion); why Zn, Cd, Hg are not typical transition elements","E"],
+   ["Electronic configurations of 3d series (Sc–Zn) and the Cr / Cu exceptions (half/full-filled stability)","E"],
+   ["General configuration (n−1)d¹⁻¹⁰ ns⁰⁻²; ions lose ns electrons first (Fe²⁺ vs Fe³⁺ configurations)","E"],
+   ["f-block position: lanthanoids (4f) and actinoids (5f), general configurations","E"]]},
+  {name:"General properties & trends of transition metals", items:[
+   ["Atomic / ionic radii trend across 3d series — initial decrease, near-constant middle, slight rise at end; shielding explanation","E"],
+   ["Melting / boiling points: high values, maximum near middle (Cr/Mo/W), Mn and Tc anomalously low","E"],
+   ["Ionisation enthalpies — irregular trend, why second IE of Cu is high, third IE jump after Mn","E"],
+   ["Oxidation states: wide range, +2 common, highest state = group number up to Mn (+7); stability trends","E"],
+   ["Why Mn shows maximum oxidation states; why Sc (+3) and Zn (+2) show only one","E"],
+   ["Magnetic properties: μ = √[n(n+2)] BM — calculate for ions (Fe²⁺, Fe³⁺, Cu²⁺, Mn²⁺…); para- vs diamagnetic","E"],
+   ["Colour of transition-metal ions: d–d transition, complementary colour; colourless Sc³⁺, Zn²⁺, Cu⁺ explained","E"],
+   ["Catalytic properties: variable oxidation states + surface adsorption (V₂O₅, Fe, Ni, Pt examples)","E"],
+   ["Complex formation: small size, high charge density, vacant d-orbitals","E"],
+   ["Interstitial compounds and alloy formation — why transition metals form both; examples (steel, brass, bronze)","E"],
+   ["Standard electrode potentials E°(M²⁺/M) trend; why Cu does not liberate H₂ from acids; E°(Cu²⁺/Cu) positive reason","E"],
+   ["Oxidising power / stability of higher oxidation states down a group; acidic character of oxides increasing with oxidation state (MnO vs Mn₂O₇)","S"],
+   ["Chromate ⇌ dichromate equilibrium and pH dependence (yellow CrO₄²⁻ / orange Cr₂O₇²⁻)","E"]]},
+  {name:"Potassium dichromate & potassium permanganate", items:[
+   ["K₂Cr₂O₇ preparation from chromite ore FeCr₂O₄ — all steps with equations (fusion, acidification, KCl crystallisation)","E"],
+   ["K₂Cr₂O₇ oxidising action in acidic medium: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O","E"],
+   ["Dichromate reactions: with Fe²⁺, I⁻, H₂S, SO₂ — balanced equations and colour changes","E"],
+   ["KMnO₄ preparation from pyrolusite MnO₂ — fusion to K₂MnO₄, then disproportionation / electrolytic oxidation","E"],
+   ["KMnO₄ in acidic medium: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O (strongest, colourless product)","E"],
+   ["KMnO₄ in neutral / faintly alkaline medium → MnO₂ (brown); in strongly alkaline → manganate MnO₄²⁻ (green)","E"],
+   ["Permanganate reactions: oxalate (autocatalysis, 60 °C), Fe²⁺, I⁻, H₂S, SO₂, NO₂⁻ — equations","E"],
+   ["Why HCl is not used with KMnO₄ titrations (Cl⁻ oxidised to Cl₂); H₂SO₄ is used","E"],
+   ["Structures: tetrahedral CrO₄²⁻ / MnO₄⁻, dichromate two tetrahedra sharing an oxygen; Cr and Mn both +7 / +6 with d⁰ configuration","S"]]},
+  {name:"Lanthanoids & actinoids", items:[
+   ["Lanthanoid contraction — cause (poor 4f shielding) and steady decrease in atomic/ionic radii La → Lu","E"],
+   ["Consequences of lanthanoid contraction: Zr ≈ Hf radii, similar properties of 4d/5d pairs, difficulty separating lanthanoids","E"],
+   ["Lanthanoid oxidation states: +3 dominant, Ce⁴⁺ oxidising, Eu²⁺/Yb²⁺ reducing — extra stability logic","E"],
+   ["Colour and magnetic behaviour of lanthanoid ions (unpaired 4f electrons)","S"],
+   ["Actinoids: +3 and higher states (+4, +5, +6, +7), greater range than lanthanoids — 5f vs 4f energy gap reason","E"],
+   ["Actinoid contraction; lanthanoids vs actinoids comparison table","E"],
+   ["Applications: lanthanoid alloys (mischmetal), actinoids as nuclear fuels (qualitative)","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT in-text “explain why” questions — written answers, not just read","S"],
+   ["NCERT exercise — full set, especially magnetic moment and E° reasoning","S"],
+   ["Previous-year questions (2023–2026): trend reasons, KMnO₄/K₂Cr₂O₇ equations, contraction","S"],
+   ["One-page exception list: Cr/Cu config, Mn melting point, Cu E°, Ce⁴⁺, Zn/Cd/Hg","S"]]}]},
+
+{title:"Coordination Compounds", time:"8–10 hrs", hours:9, marks:7, hue:290,
+ focus:"Nomenclature, isomerism and CFT splitting diagrams decide this chapter. Practise naming both ways and drawing Δo / Δt for every d-count.",
+ groups:[
+  {name:"Basics: Werner’s theory, ligands, coordination number", items:[
+   ["Coordination entity, central metal atom/ion, ligands, coordination sphere vs ionisation sphere","E"],
+   ["Werner’s theory: primary valency (ionisable, = oxidation state) vs secondary valency (non-ionisable, = coordination number)","E"],
+   ["Double salts vs coordination compounds — Mohr’s salt / potash alum vs K₄[Fe(CN)₆] test with ions in solution","E"],
+   ["Ligands: monodentate, bidentate (en, oxalate), polydentate (EDTA hexadentate); chelate effect and stability","E"],
+   ["Ambidentate ligands: NO₂⁻ (nitro/nitrito), SCN⁻ (thiocyanato/isothiocyanato), CN⁻","E"],
+   ["Coordination number — common 4 and 6; geometry linked to CN (tetrahedral / square planar / octahedral)","E"],
+   ["Oxidation number of central metal in any complex — calculation method","E"],
+   ["Homoleptic vs heteroleptic complexes; cationic, anionic, neutral complexes","S"]]},
+  {name:"Nomenclature (IUPAC)", items:[
+   ["Naming rules order: ligands alphabetically → central metal → oxidation state in Roman numerals","E"],
+   ["Anionic ligand names ending -o (chlorido, cyanido, oxalato, hydroxido); neutral ligands (ammine, aqua, carbonyl)","E"],
+   ["Metal name in anionic complex ends -ate (ferrate, cuprate, zincate, argentate); cationic/neutral keep metal name","E"],
+   ["Prefixes di/tri/tetra vs bis/tris/tetrakis for complex ligand names (en, oxalate)","E"],
+   ["Formula → name practice: [Co(NH₃)₆]Cl₃, K₃[Fe(CN)₆], [Pt(NH₃)₂Cl₂], Na₂[Zn(OH)₄] type","E"],
+   ["Name → formula practice, including counter-ion balancing","E"]]},
+  {name:"Isomerism in coordination compounds", items:[
+   ["Structural isomerism overview: ionisation, linkage, coordination, solvate (hydrate)","E"],
+   ["Ionisation isomers: [Co(NH₃)₅Br]SO₄ vs [Co(NH₃)₅SO₄]Br — AgNO₃ / BaCl₂ distinguishing test","E"],
+   ["Linkage isomers from ambidentate ligands: [Co(NH₃)₅(NO₂)]²⁺ vs ONO form","E"],
+   ["Coordination isomers: [Co(NH₃)₆][Cr(CN)₆] vs [Cr(NH₃)₆][Co(CN)₆]","E"],
+   ["Solvate / hydrate isomers: [Cr(H₂O)₆]Cl₃ series (violet / blue-green / dark green) with AgCl test","E"],
+   ["Geometrical isomerism: cis/trans in square planar [Pt(NH₃)₂Cl₂] (cisplatin) and octahedral MA₄B₂ / M(AA)₂B₂","E"],
+   ["Optical isomerism: [Co(en)₃]³⁺, cis-[CoCl₂(en)₂]⁺ — non-superimposable mirror images, no plane of symmetry","E"],
+   ["fac / mer isomerism in MA₃B₃ octahedral complexes","S"]]},
+  {name:"Bonding: VBT and crystal field theory", items:[
+   ["Valence bond theory: hybridisation vs geometry — sp³ tetrahedral, dsp² square planar, sp³d² / d²sp³ octahedral","E"],
+   ["Inner-orbital (d²sp³, low spin) vs outer-orbital (sp³d², high spin) complexes with examples","E"],
+   ["VBT worked examples: [Fe(CN)₆]⁴⁻, [FeF₆]³⁻, [Ni(CO)₄], [NiCl₄]²⁻, [Ni(CN)₄]²⁻, [CoF₆]³⁻","E"],
+   ["Limitations of VBT (no colour / spectra explanation, no strong-weak ligand distinction)","S"],
+   ["Crystal field theory: d-orbital splitting in octahedral field — t2g (lower) and eg (higher), Δo","E"],
+   ["Tetrahedral splitting — inverted pattern, Δt = (4/9)Δo, always high spin","E"],
+   ["Spectrochemical series: I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CN⁻ < CO","E"],
+   ["Strong-field vs weak-field ligands; pairing energy P vs Δo decides low / high spin (d⁴–d⁷)","E"],
+   ["Electronic configurations t2g/eg filling for d¹–d¹⁰ in strong and weak octahedral fields; unpaired electrons","E"],
+   ["Square planar splitting idea and why d⁸ Ni²⁺/Pt²⁺ with strong ligands is diamagnetic dsp²","S"]]},
+  {name:"Colour, magnetism, stability & applications", items:[
+   ["Colour from d–d transition: absorbed colour vs observed complementary colour; [Ti(H₂O)₆]³⁺ violet explanation","E"],
+   ["Magnetic moment μ = √[n(n+2)] BM for complexes; predicting para/diamagnetic from CFT filling","E"],
+   ["Stability of complexes and chelate effect (EDTA, en complexes more stable)","E"],
+   ["Importance: EDTA in lead poisoning / water softening, cisplatin anticancer, chlorophyll & haemoglobin as complexes, Ag(CN)₂⁻ in silver extraction, Ni(CO)₄ Mond process","E"],
+   ["Distinguishing tests using complexes: Fe³⁺ with SCN⁻ (blood red), Cu²⁺ with excess NH₃ (deep blue)","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT examples + in-text: nomenclature and isomer counting, unaided","S"],
+   ["NCERT exercise — full set, especially CFT configurations and magnetic moments","S"],
+   ["Previous-year questions (2023–2026): naming, isomerism, Δo filling, colour reasons","S"],
+   ["Flash drill: 15 formulas → name + oxidation state + CN + geometry in 10 minutes","S"]]}]},
+
+{title:"Biomolecules", time:"6–8 hrs", hours:7, marks:7, hue:120,
+ focus:"Structure-recall chapter: glucose/fructose, amino acids, protein structure levels, vitamins and DNA vs RNA. Diagrams and deficiency diseases are direct marks.",
+ groups:[
+  {name:"Carbohydrates — classification & monosaccharides", items:[
+   ["Carbohydrates definition (polyhydroxy aldehydes/ketones); classification: mono / oligo / polysaccharides","E"],
+   ["Aldose vs ketose; triose–hexose naming; reducing vs non-reducing sugars","E"],
+   ["Glucose preparation (sucrose hydrolysis, starch hydrolysis) and physical properties","E"],
+   ["Glucose reactions proving structure: HI → n-hexane, Br₂ water → gluconic acid, HNO₃ → saccharic acid, HCN / NH₂OH / acetic anhydride evidence for –CHO, 5 –OH, primary alcoholic group","E"],
+   ["Glucose cyclic structure: α- and β-D-(+)-glucose, pyranose ring, anomers, why glucose does not give Schiff / NaHSO₃ tests","E"],
+   ["Fructose structure: ketohexose, furanose ring, α/β forms; laevorotatory, sweetest sugar","E"],
+   ["Glucose vs fructose distinguishing points; both reduce Tollens’/Fehling’s (fructose via enediol in alkali)","E"],
+   ["D / L configuration idea and (+) / (−) rotation notation","S"]]},
+  {name:"Disaccharides & polysaccharides", items:[
+   ["Sucrose: glucose + fructose, α,β-glycosidic link, non-reducing, inversion of cane sugar (+66.5° → −19.7°)","E"],
+   ["Maltose: two glucose units, α(1→4) link, reducing sugar","E"],
+   ["Lactose: galactose + glucose, β(1→4) link, milk sugar, reducing","E"],
+   ["Starch: amylose (α1→4, helical, blue-black with I₂) vs amylopectin (α1→4 + α1→6 branched)","E"],
+   ["Cellulose: β(1→4) glucose polymer, straight chains, not digested by humans; cotton/wood source","E"],
+   ["Glycogen: animal starch, highly branched storage polysaccharide in liver/muscles","E"]]},
+  {name:"Proteins & amino acids", items:[
+   ["Amino acids: –NH₂ and –COOH on α-carbon; essential vs non-essential amino acids with examples","E"],
+   ["Zwitterion structure, amphoteric behaviour, isoelectric point idea","E"],
+   ["Acidic (Asp, Glu), basic (Lys, Arg, His) and neutral amino acids classification","E"],
+   ["Peptide bond formation; dipeptide / polypeptide; N-terminal and C-terminal ends","E"],
+   ["Primary structure: amino-acid sequence (insulin example)","E"],
+   ["Secondary structure: α-helix (H-bonding) and β-pleated sheet; keratin / fibroin examples","E"],
+   ["Tertiary structure: folding by H-bonds, disulphide, ionic, hydrophobic interactions; fibrous vs globular proteins","E"],
+   ["Quaternary structure: subunit assembly (haemoglobin, 4 subunits)","E"],
+   ["Denaturation: heat / pH destroys 2°/3° structure, primary intact; egg-white coagulation, curdling of milk","E"],
+   ["Protein functions list: enzymes, hormones (insulin), structural, transport, antibodies","S"]]},
+  {name:"Enzymes & vitamins", items:[
+   ["Enzymes: biocatalysts, specificity, lock-and-key idea, optimum temperature / pH, examples (maltase, invertase, zymase)","E"],
+   ["Vitamins: fat-soluble A, D, E, K vs water-soluble B-group and C; storage difference","E"],
+   ["Vitamin A (retinol) — xerophthalmia / night blindness; sources","E"],
+   ["Vitamin B₁ thiamine — beri-beri; B₂ riboflavin — cheilosis; B₆ — convulsions; B₁₂ — pernicious anaemia","E"],
+   ["Vitamin C ascorbic acid — scurvy; Vitamin D calciferol — rickets / osteomalacia; Vitamin K — blood clotting; Vitamin E — antioxidant / fertility","E"],
+   ["Full vitamin table: name, solubility, deficiency disease, source — one-mark ready","E"]]},
+  {name:"Nucleic acids", items:[
+   ["Nucleic acids: polynucleotides; nucleotide = base + pentose sugar + phosphate; nucleoside = base + sugar","E"],
+   ["Bases: purines (adenine, guanine) and pyrimidines (cytosine, thymine in DNA; uracil in RNA)","E"],
+   ["DNA double helix: two antiparallel strands, A=T and G≡C base pairing, sugar–phosphate backbone","E"],
+   ["RNA types: m-RNA, t-RNA, r-RNA and their roles in protein synthesis","E"],
+   ["DNA vs RNA comparison table: sugar, bases, strands, function, location","E"],
+   ["Biological functions: heredity / genetic information, protein synthesis","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT in-text + exercise — structure diagrams of glucose, fructose, sucrose drawn from memory","S"],
+   ["Previous-year questions (2023–2026): vitamin deficiency, protein levels, DNA/RNA, reducing sugars","S"],
+   ["Assertion–reason sets on carbohydrates and proteins","S"],
+   ["One-page table revision: sugars, vitamins, amino-acid types","S"]]}]},
+
+{title:"Haloalkanes and Haloarenes", time:"8–10 hrs", hours:9, marks:6, hue:8,
+ focus:"SN1 vs SN2 is the heart of this chapter, with haloarene resonance reasons close behind. Every mechanism must be drawable from memory.",
+ groups:[
+  {name:"Classification, nomenclature & C–X bond", items:[
+   ["Classification: alkyl / allylic / benzylic / vinylic / aryl halides with structures","E"],
+   ["Primary, secondary, tertiary haloalkanes; mono/di/trihalo compounds (gem vs vicinal dihalides)","E"],
+   ["IUPAC and common nomenclature of haloalkanes and haloarenes","E"],
+   ["Nature of C–X bond: polarity, bond length and bond enthalpy order C–F > C–Cl > C–Br > C–I; reactivity order","E"]]},
+  {name:"Preparation of haloalkanes", items:[
+   ["From alcohols: HCl/ZnCl₂ (Lucas), PCl₅, SOCl₂ (best — gaseous by-products), PBr₃, red P + I₂","E"],
+   ["From alkenes: addition of HX (Markovnikov) and Br₂; allylic bromination with NBS idea","S"],
+   ["Halogen exchange: Finkelstein reaction (R–Cl/Br + NaI/acetone → R–I) and why it works","E"],
+   ["Swarts reaction: R–Cl/Br + AgF / Hg₂F₂ / CoF₂ → alkyl fluorides","E"],
+   ["Free-radical halogenation of alkanes — poor yield / mixture limitation","S"]]},
+  {name:"Properties & reactions of haloalkanes", items:[
+   ["Physical properties: boiling point order (RI > RBr > RCl > RF; branching lowers b.p.), density, low water solubility","E"],
+   ["Nucleophilic substitution overview: R–X + Nu⁻ → R–Nu + X⁻; product table (OH⁻, CN⁻, AgCN, NH₃, RO⁻, RCOO⁻, NO₂⁻/AgNO₂)","E"],
+   ["SN2 mechanism: one step, backside attack, inversion of configuration (Walden), rate = k[R–X][Nu⁻]","E"],
+   ["SN2 reactivity order: 1° > 2° > 3°; methyl fastest; steric hindrance explanation","E"],
+   ["SN1 mechanism: carbocation intermediate, two steps, rate = k[R–X], racemisation","E"],
+   ["SN1 reactivity order: 3° > 2° > 1°; allylic / benzylic halides fast in both SN1 and SN2 — resonance reasons","E"],
+   ["SN1 vs SN2 comparison table + predicting mechanism for a given halide / solvent","E"],
+   ["Elimination: dehydrohalogenation with alcoholic KOH; Saytzeff rule (more substituted alkene major)","E"],
+   ["Substitution vs elimination competition — aqueous KOH gives alcohol, alcoholic KOH gives alkene","E"],
+   ["Optical activity basics for SN1/SN2 questions: chiral carbon, enantiomers, racemic mixture, retention vs inversion","S"]]},
+  {name:"Reaction with metals", items:[
+   ["Grignard reagent: R–X + Mg / dry ether → RMgX; reactivity order RI > RBr > RCl; moisture sensitivity","E"],
+   ["Wurtz reaction: 2R–X + Na / dry ether → R–R; limitation with two different halides (mixture)","E"],
+   ["Wurtz–Fittig and Fittig reactions for haloarenes","S"]]},
+  {name:"Haloarenes", items:[
+   ["Preparation: electrophilic halogenation of benzene (Cl₂/FeCl₃, Br₂/FeBr₃) with directing logic","E"],
+   ["Sandmeyer reaction: aniline → diazonium → chlorobenzene / bromobenzene (CuCl/HCl, CuBr/HBr)","E"],
+   ["Gattermann reaction (Cu powder / HCl) and iodobenzene via KI; fluorobenzene via Balz–Schiemann (diazonium tetrafluoroborate, heat)","E"],
+   ["Physical properties of haloarenes vs haloalkanes (b.p., density, insolubility)","S"],
+   ["Why haloarenes resist nucleophilic substitution: resonance partial double-bond C–X, sp² carbon, phenyl cation instability, electron-rich ring repels nucleophile","E"],
+   ["Dow’s process: chlorobenzene + aq. NaOH, 623 K, 300 atm → phenol (extreme conditions prove low reactivity)","E"],
+   ["Electrophilic substitution in chlorobenzene: o/p-directing but deactivating — halogenation, nitration, sulphonation, Friedel–Crafts with products","E"],
+   ["Why –Cl is o/p-directing despite −I effect: +R donation wins for orientation, −I wins for rate","E"],
+   ["Benzylic vs vinylic/aryl halide reactivity contrast in SN reactions","S"]]},
+  {name:"Board drill & conversions", items:[
+   ["Conversions: alcohol → halide → alcohol / alkene / ether / nitrile / amine chains","S"],
+   ["NCERT exercise — full set, especially mechanism and reactivity-order questions","S"],
+   ["Previous-year questions (2023–2026): SN1/SN2 prediction, haloarene reasons, named reactions","S"],
+   ["Named-reaction card: Finkelstein, Swarts, Wurtz, Sandmeyer, Gattermann, Balz–Schiemann, Dow","S"]]}]},
+
+{title:"Amines", time:"8–10 hrs", hours:9, marks:6, hue:215,
+ focus:"Basicity orders, aniline’s special behaviour and diazonium-salt conversions. The diazonium section alone feeds multi-step conversion questions every year.",
+ groups:[
+  {name:"Structure, classification & nomenclature", items:[
+   ["Amine classification: primary / secondary / tertiary; simple vs mixed amines; aliphatic vs aromatic (aniline)","E"],
+   ["Structure: pyramidal nitrogen, sp³, lone pair — origin of basicity and nucleophilicity","E"],
+   ["IUPAC nomenclature of amines (alkanamine) and common names; N-substitution naming for 2°/3° amines","E"],
+   ["Naming aromatic amines: aniline, N-methylaniline, toluidines, nitroanilines","S"]]},
+  {name:"Preparation of amines", items:[
+   ["Reduction of nitro compounds: Sn/HCl, Fe/HCl, H₂/Pd (catalytic), LiAlH₄ — nitrobenzene → aniline","E"],
+   ["Ammonolysis of alkyl halides: R–X + NH₃ → mixture of 1°/2°/3° amines + quaternary salt; excess NH₃ favours 1°","E"],
+   ["Reduction of nitriles: R–CN + LiAlH₄ or H₂/Ni → R–CH₂NH₂ (one carbon more — Mendius reduction)","E"],
+   ["Reduction of amides: R–CONH₂ + LiAlH₄ → R–CH₂NH₂","E"],
+   ["Gabriel phthalimide synthesis: pure primary aliphatic amine; why aromatic 1° amines cannot be made this way","E"],
+   ["Hoffmann bromamide degradation: R–CONH₂ + Br₂/NaOH → R–NH₂ (one carbon less)","E"],
+   ["Choosing the right preparation: same-carbon vs one-more vs one-less carbon amine conversions","S"]]},
+  {name:"Physical properties & basic character", items:[
+   ["Physical properties: b.p. order (1° > 2° > 3° H-bonding), solubility of lower amines, aniline insolubility, fishy odour","E"],
+   ["Basicity in aqueous solution: aliphatic order 2° > 1° > 3° > NH₃ (ethyl series) — +I, solvation and steric effects together","E"],
+   ["Methyl series exception: (CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃ in water; gas-phase order 3° > 2° > 1° > NH₃","E"],
+   ["Aniline is a weaker base than ammonia / aliphatic amines — lone pair delocalised into ring (resonance structures)","E"],
+   ["Substituted anilines: electron-donating groups raise basicity (p-toluidine > aniline), electron-withdrawing lower it (p-nitroaniline weakest)","E"],
+   ["pKb values: lower pKb = stronger base; comparing amines from pKb data","E"],
+   ["Salt formation with acids and regeneration of amine with NaOH (separation / solubility test)","S"]]},
+  {name:"Chemical reactions of amines", items:[
+   ["Alkylation with R–X (excess gives quaternary ammonium salt) and acylation with RCOCl / (CH₃CO)₂O (amide; pyridine role)","E"],
+   ["Benzoylation of aniline (Schotten–Baumann idea) — protection of –NH₂ group","S"],
+   ["Carbylamine reaction: 1° amine + CHCl₃ + alc. KOH → foul-smelling isocyanide; test for primary amines (aliphatic and aromatic)","E"],
+   ["Reaction with HNO₂: aliphatic 1° amine → alcohol + N₂↑; 2° amine → nitrosamine; aniline at 273–278 K → diazonium salt","E"],
+   ["Hinsberg test: benzenesulphonyl chloride distinguishes 1° (alkali-soluble), 2° (insoluble), 3° (no reaction) amines","E"],
+   ["Distinguishing 1° / 2° / 3° amines and aniline vs ethylamine — test selection","E"]]},
+  {name:"Electrophilic substitution in aniline", items:[
+   ["Aniline is strongly activating, o/p-directing — bromination gives 2,4,6-tribromoaniline (white precipitate, bromine water test)","E"],
+   ["Controlled bromination: acetylation protection → p-bromoaniline as major product, then hydrolysis","E"],
+   ["Nitration of aniline: anilinium ion in strong acid is m-directing → significant m-nitroaniline; protection route for p-nitroaniline","E"],
+   ["Sulphonation: aniline + conc. H₂SO₄ → sulphanilic acid (zwitterion structure)","E"],
+   ["Friedel–Crafts fails with aniline — salt formation with AlCl₃, nitrogen positive, ring deactivated","E"]]},
+  {name:"Diazonium salts", items:[
+   ["Diazotisation: aniline + NaNO₂/HCl at 273–278 K → benzene diazonium chloride; why low temperature, why used immediately","E"],
+   ["Structure and resonance stability of arenediazonium ion; aliphatic diazonium salts are unstable","E"],
+   ["Replacement by Cl / Br: Sandmeyer (CuCl, CuBr) and Gattermann (Cu/HCl) reactions","E"],
+   ["Replacement by I (KI), F (Balz–Schiemann, HBF₄ then heat), CN (CuCN — Sandmeyer, benzonitrile)","E"],
+   ["Replacement by OH: warming with water → phenol; replacement by H: H₃PO₂ or ethanol → benzene (deamination)","E"],
+   ["Replacement by NO₂: NaNO₂/Cu → nitrobenzene (route to m-dinitrobenzene type conversions)","S"],
+   ["Azo coupling: diazonium + phenol (alkaline) → p-hydroxyazobenzene (orange dye); + aniline (acidic) → p-aminoazobenzene (yellow dye)","E"],
+   ["Coupling conditions: phenol in alkali, aniline in acid — reason; coupling at para position","E"],
+   ["Importance of diazonium salts in synthesis: introducing Cl, Br, I, F, CN, OH, NO₂ into ring positions direct substitution cannot reach","E"]]},
+  {name:"Board drill & conversions", items:[
+   ["Conversions: benzene → aniline → diazonium → phenol / chlorobenzene / benzonitrile / azo dye chains","S"],
+   ["NCERT exercise — full set, especially basicity orders with reasons","S"],
+   ["Previous-year questions (2023–2026): pKb comparison, Hinsberg/carbylamine tests, coupling products","S"],
+   ["Named-reaction card: Gabriel, Hoffmann bromamide, carbylamine, Hinsberg, Sandmeyer, Gattermann, Balz–Schiemann","S"]]}]},
+
+{title:"Alcohols, Phenols and Ethers", time:"8–10 hrs", hours:9, marks:6, hue:175,
+ focus:"Acidity comparisons, dehydration/oxidation of alcohols, phenol’s ring reactions (Reimer–Tiemann, Kolbe) and Williamson ether synthesis.",
+ groups:[
+  {name:"Classification, nomenclature & structures", items:[
+   ["Alcohol classification: 1° / 2° / 3°; allylic, benzylic, vinylic alcohols; mono/di/polyhydric (glycol, glycerol)","E"],
+   ["Phenols: mono/di/trihydric (catechol, resorcinol, hydroquinone); cresols","S"],
+   ["Ethers: simple (symmetrical) vs mixed (unsymmetrical); alkoxyalkane nomenclature","E"],
+   ["IUPAC nomenclature of alcohols, phenols and ethers — naming and formula writing both ways","E"],
+   ["Structures and bond angles: C–O–H / C–O–C angle ~108.9° / 111.7°, sp³ oxygen, polarity","E"]]},
+  {name:"Preparation of alcohols & phenols", items:[
+   ["Alcohols from alkenes: acid-catalysed hydration (Markovnikov) and hydroboration–oxidation (anti-Markovnikov, B₂H₆ then H₂O₂/OH⁻)","E"],
+   ["Alcohols from carbonyl compounds: aldehyde/ketone + NaBH₄ or LiAlH₄ or H₂/Ni → 1° / 2° alcohol","E"],
+   ["Alcohols from Grignard reagents: RMgX + methanal → 1°, other aldehyde → 2°, ketone → 3° alcohol","E"],
+   ["Phenol from cumene: cumene → cumene hydroperoxide → phenol + acetone (industrial method)","E"],
+   ["Phenol from chlorobenzene (Dow), from benzene sulphonic acid (alkali fusion), from diazonium salt (warm water)","E"],
+   ["Choosing preparation routes in conversions (alkene → alcohol, benzene → phenol)","S"]]},
+  {name:"Physical properties & acidity", items:[
+   ["Boiling points: alcohols > ethers / hydrocarbons of similar mass (H-bonding); 1° > 2° > 3°; phenol high b.p.","E"],
+   ["Solubility: lower alcohols miscible with water, decreases with carbon chain; phenol slightly soluble","E"],
+   ["Acidity of alcohols: weaker than water; order methanol > 1° > 2° > 3° (+I effect destabilises alkoxide)","E"],
+   ["Phenol is more acidic than alcohol and water — phenoxide resonance stabilisation vs alkoxide","E"],
+   ["Phenol vs carboxylic acid acidity; phenol + NaOH soluble but + NaHCO₃ no reaction (distinguishing test)","E"],
+   ["Substituted phenols: electron-withdrawing groups (nitro) increase acidity (p-nitrophenol > phenol), donating groups (methyl) decrease it","E"],
+   ["Reaction with Na metal: alcohols and phenol liberate H₂; ethers do not","S"]]},
+  {name:"Chemical reactions of alcohols", items:[
+   ["Esterification: R–OH + R′COOH / conc. H₂SO₄ ⇌ ester; also with acid chlorides / anhydrides; fruity smell test","E"],
+   ["Reaction with HX / PX₃ / SOCl₂ → alkyl halides (link to Haloalkanes chapter); Lucas test distinguishes 1°/2°/3° alcohols (turbidity timing)","E"],
+   ["Dehydration: conc. H₂SO₄, 443 K → alkene (Saytzeff); 413 K with excess alcohol → ether; ease order 3° > 2° > 1°","E"],
+   ["Oxidation: 1° → aldehyde (PCC, controlled) → carboxylic acid (strong oxidant); 2° → ketone; 3° resists oxidation","E"],
+   ["Oxidising agents table: PCC, CrO₃, KMnO₄, K₂Cr₂O₇/H⁺, Cu/573 K dehydrogenation (1° → aldehyde, 2° → ketone, 3° → alkene)","E"],
+   ["Distinguishing 1° / 2° / 3° alcohols: Lucas test + oxidation products","E"]]},
+  {name:"Chemical reactions of phenols", items:[
+   ["Electrophilic substitution: phenol strongly activating, o/p-directing (resonance structures)","E"],
+   ["Bromination: Br₂ water → 2,4,6-tribromophenol (white ppt, test for phenol); Br₂/CS₂ low temp → p-bromophenol major","E"],
+   ["Nitration: dil. HNO₃ → o/p-nitrophenol (steam-distillation separation, intramolecular H-bond in ortho); conc. HNO₃ → picric acid (2,4,6-trinitrophenol)","E"],
+   ["Sulphonation of phenol (o/p products, temperature control) and Friedel–Crafts alkylation/acylation idea","S"],
+   ["Reimer–Tiemann reaction: phenol + CHCl₃/aq. NaOH → salicylaldehyde (o-hydroxybenzaldehyde); dichlorocarbene intermediate idea","E"],
+   ["Kolbe’s reaction: phenol + NaOH, CO₂, 400 K, 4–7 atm → sodium salicylate → salicylic acid","E"],
+   ["Reaction with Zn dust → benzene; oxidation to benzoquinone; coupling with diazonium salt → azo dye","E"],
+   ["FeCl₃ test for phenol (violet colouration) and distinguishing phenol from alcohol / benzoic acid","E"]]},
+  {name:"Ethers: preparation & reactions", items:[
+   ["Williamson synthesis: R–X + R′ONa → R–O–R′; best with 1° alkyl halide — 3° halide gives elimination instead","E"],
+   ["Williamson for aryl ethers: phenoxide + alkyl halide → anisole type; why aryl halide route fails","E"],
+   ["Dehydration of alcohols to ethers (conc. H₂SO₄, 413 K) — only for symmetrical / 1° alcohol ethers, limitations","E"],
+   ["Physical properties of ethers: low b.p. (no H-bonding), slight water solubility, inertness — used as solvents","E"],
+   ["Cleavage by HX: R–O–R′ + HI → R–I + R′–OH; reactivity HI > HBr > HCl; excess HI cleaves both sides","E"],
+   ["Cleavage rules: smaller alkyl gives alkyl iodide (SN2); 3° alkyl gives tertiary iodide (SN1); anisole + HI → phenol + CH₃I (aryl–O bond not cleaved)","E"],
+   ["Electrophilic substitution in anisole: o/p-directing, activating — bromination, nitration, Friedel–Crafts products","E"]]},
+  {name:"Board drill & conversions", items:[
+   ["Conversions: phenol → salicylaldehyde / salicylic acid / anisole / benzene; alcohol → alkene / ether / aldehyde chains","S"],
+   ["NCERT exercise — full set, especially acidity orders and Williamson limitations","S"],
+   ["Previous-year questions (2023–2026): Reimer–Tiemann/Kolbe products, ether cleavage, Lucas test","S"],
+   ["Named-reaction card: hydroboration–oxidation, cumene process, Reimer–Tiemann, Kolbe, Williamson","S"]]}]},
+
+{title:"Aldehydes, Ketones and Carboxylic Acids", time:"12–14 hrs", hours:13, marks:8, hue:350,
+ focus:"The biggest organic chapter: nucleophilic addition, aldol/Cannizzaro, haloform, acidity orders and distinguishing tests. Conversions here decide the top scores.",
+ groups:[
+  {name:"Nomenclature, structure & preparation of carbonyls", items:[
+   ["Carbonyl group structure: sp² carbon, polar C=O, trigonal planar; aldehyde vs ketone reactivity basis","E"],
+   ["IUPAC nomenclature: -al, -one, -carbaldehyde / -carboxylic acid suffixes; common names (formaldehyde, acetaldehyde, acetone, benzaldehyde, acetophenone)","E"],
+   ["Preparation of aldehydes: 1° alcohol oxidation (PCC), Rosenmund reduction (RCOCl + H₂/Pd–BaSO₄ → RCHO)","E"],
+   ["Stephen reaction: R–CN + SnCl₂/HCl then hydrolysis → aldehyde; DIBAL-H reduction of nitrile/ester → aldehyde","E"],
+   ["Gattermann–Koch reaction: benzene + CO/HCl, anhyd. AlCl₃/CuCl → benzaldehyde","E"],
+   ["Preparation of ketones: 2° alcohol oxidation, nitrile + Grignard then hydrolysis, Friedel–Crafts acylation of benzene","E"],
+   ["Hydration of alkynes (Hg²⁺/H₂SO₄): ethyne → acetaldehyde, propyne → acetone; ozonolysis products of alkenes","E"],
+   ["Benzaldehyde from toluene: Etard reaction (CrO₂Cl₂), side-chain chlorination then hydrolysis (benzal chloride route)","S"]]},
+  {name:"Physical properties & nucleophilic addition", items:[
+   ["Boiling points: aldehydes/ketones higher than hydrocarbons/ethers, lower than alcohols (dipole, no H-bonding); solubility of lower members","E"],
+   ["Nucleophilic addition mechanism: Nu⁻ attacks carbonyl carbon, tetrahedral intermediate; aldehydes more reactive than ketones (steric + +I reasons)","E"],
+   ["Reactivity order: methanal > ethanal > propanone; aromatic carbonyls less reactive (resonance)","E"],
+   ["Addition of HCN → cyanohydrin (base catalyst); addition of NaHSO₃ → bisulphite adduct (purification / separation use)","E"],
+   ["Addition of Grignard reagent then hydrolysis → 1°/2°/3° alcohols (methanal/aldehyde/ketone pattern)","E"],
+   ["Addition of alcohols: hemiacetal → acetal (dry HCl); cyclic acetals as protecting groups idea","E"],
+   ["Reaction with ammonia derivatives H₂N–G: oxime, hydrazone, phenylhydrazone, 2,4-DNP derivative (orange ppt — carbonyl test), semicarbazone","E"],
+   ["Why semicarbazide reacts through –NH₂ end, not amide nitrogen (resonance)","S"]]},
+  {name:"Reduction, oxidation & haloform", items:[
+   ["Reduction to alcohols: NaBH₄, LiAlH₄, H₂/Ni (aldehyde → 1°, ketone → 2° alcohol)","E"],
+   ["Clemmensen reduction: Zn–Hg / conc. HCl → alkane (C=O → CH₂); when to prefer it (acid-stable compounds)","E"],
+   ["Wolff–Kishner reduction: NH₂NH₂, KOH, ethylene glycol, heat → alkane; when to prefer it (base-stable / acid-sensitive)","E"],
+   ["Oxidation of aldehydes: Tollens’ reagent (silver mirror), Fehling’s solution (red Cu₂O), Benedict’s — equations and which aldehydes respond","E"],
+   ["Benzaldehyde gives Tollens’ but not Fehling’s — the classic exception","E"],
+   ["Ketones resist mild oxidation; strong oxidation cleaves C–C (Popoff’s rule idea for unsymmetrical ketones)","S"],
+   ["Haloform reaction: CH₃CO– / CH₃CH(OH)– + I₂/NaOH → yellow CHI₃ (iodoform test); which compounds give it and which do not","E"]]},
+  {name:"Aldol, Cannizzaro & ring substitution", items:[
+   ["Aldol condensation: aldehyde/ketone with α-H + dil. NaOH → β-hydroxy aldehyde/ketone → α,β-unsaturated carbonyl on heating","E"],
+   ["Cross aldol condensation and product prediction (which partner forms enolate); intramolecular aldol idea","E"],
+   ["Cannizzaro reaction: aldehyde with no α-H + conc. KOH → alcohol + carboxylate (disproportionation); methanal, benzaldehyde examples","E"],
+   ["Cross Cannizzaro: methanal is oxidised preferentially (formate + benzyl alcohol)","S"],
+   ["Deciding aldol vs Cannizzaro from structure (presence / absence of α-hydrogen)","E"],
+   ["Electrophilic substitution in benzaldehyde / acetophenone: m-directing, deactivating — nitration, sulphonation, halogenation products","E"]]},
+  {name:"Carboxylic acids: preparation, properties, acidity", items:[
+   ["IUPAC nomenclature of carboxylic acids (-oic acid); common names formic, acetic, benzoic acid","E"],
+   ["Preparation: 1° alcohol / aldehyde oxidation, alkylbenzene side-chain oxidation (KMnO₄ — toluene → benzoic acid), nitrile hydrolysis","E"],
+   ["Preparation: Grignard + CO₂ then hydrolysis (one carbon more); ester / amide / acyl chloride hydrolysis","E"],
+   ["Physical properties: high b.p. (H-bonded dimers), solubility decreasing with chain length, benzoic acid sparingly soluble in cold water","E"],
+   ["Acidity: resonance-stabilised carboxylate; stronger than phenol/alcohol; reacts with NaHCO₃ with effervescence (test vs phenol)","E"],
+   ["Substituent effects: electron-withdrawing groups increase acidity (ClCH₂COOH > CH₃COOH; more Cl = stronger), donating groups decrease it","E"],
+   ["Acidity orders: formic > benzoic > acetic; haloacids by halogen and distance; substituted benzoic acids (p-nitro > benzoic > p-methyl)","E"]]},
+  {name:"Reactions of carboxylic acids", items:[
+   ["Salt formation with NaOH / NaHCO₃ / Na metal; esterification with alcohols (Fischer, conc. H₂SO₄)","E"],
+   ["Formation of acid derivatives: with SOCl₂/PCl₅ → acyl chloride; with NH₃ then heat → amide; with P₂O₅ → anhydride","E"],
+   ["Reduction: LiAlH₄ → 1° alcohol; B₂H₆ selectively reduces –COOH in presence of other groups","E"],
+   ["Decarboxylation: sodium salt + soda lime, heat → alkane (one carbon less); Kolbe electrolysis idea","E"],
+   ["Hell–Volhard–Zelinsky reaction: R–CH₂COOH + Br₂/red P → α-bromo acid","E"],
+   ["Electrophilic substitution in benzoic acid: m-directing — nitration (m-nitrobenzoic acid), bromination, sulphonation; Friedel–Crafts does not occur (reason)","E"]]},
+  {name:"Distinguishing tests, conversions & board drill", items:[
+   ["Aldehyde vs ketone: Tollens’ / Fehling’s / Schiff’s reagent","E"],
+   ["Ethanal vs propanone, benzaldehyde vs acetophenone: iodoform + Tollens’ combinations","E"],
+   ["Formic acid vs acetic acid: Tollens’ / Fehling’s (formic acid is reducing); benzoic acid vs phenol: NaHCO₃ / FeCl₃","E"],
+   ["Conversions: benzene → benzaldehyde / acetophenone / benzoic acid; toluene → benzoic acid; ethanol → propanoic acid type chains","S"],
+   ["NCERT exercise — full set, especially structure-deduction (molecular formula + test results) questions","S"],
+   ["Previous-year questions (2023–2026): aldol/Cannizzaro products, acidity orders, conversions","S"],
+   ["Named-reaction card: Rosenmund, Stephen, DIBAL-H, Gattermann–Koch, Etard, Clemmensen, Wolff–Kishner, aldol, Cannizzaro, HVZ","S"]]}]}
+];
+
+/* ---------- state ---------- */
+var checked = {};           // id -> true (auto-saved to localStorage; export/import to move devices)
+var STORAGE_KEY = "class-12-cbse-chemistry-syllabus-checklist:checkedIds:v1";
+
+function saveProgress(){
+  try{
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(Object.keys(checked).sort()));
+  }catch(e){ /* storage unavailable (e.g. private mode) — ticks still work for this session */ }
+}
+function clearSavedProgress(){
+  try{ window.localStorage.removeItem(STORAGE_KEY); }catch(e){}
+}
+function restoreProgress(){
+  var ids;
+  try{ ids = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "[]"); }
+  catch(e){ return; }
+  if(!Array.isArray(ids)) return;
+  checked = {};
+  ids.forEach(function(id){ if(itemEls[id]) checked[id] = true; });
+  Object.keys(itemEls).forEach(function(id){
+    var on = !!checked[id];
+    itemEls[id].input.checked = on;
+    itemEls[id].li.classList.toggle("done", on);
+  });
+}
+var filter = "all";
+var query = "";
+var totalItems = 0, totalEssential = 0;
+var chapterEls = [], itemEls = {};   // id -> {li, input, chapterIndex, type}
+var $ = function(id){ return document.getElementById(id); };
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+function build(){
+  var main = $("chapters"), dock = $("dock");
+  CHAPTERS.forEach(function(ch, ci){
+    var chTotal = 0, chEss = 0;
+    ch.groups.forEach(function(g){ g.items.forEach(function(it){ chTotal++; if(it[1]==="E") chEss++; }); });
+    totalItems += chTotal; totalEssential += chEss;
+
+    var sec = document.createElement("section");
+    sec.className = "chapter";
+    sec.id = "chapter-" + (ci+1);
+    sec.style.setProperty("--hue", ch.hue);
+    sec.setAttribute("aria-label", "Chapter " + (ci+1) + ": " + ch.title);
+
+    var groupsHtml = "";
+    ch.groups.forEach(function(g, gi){
+      groupsHtml += '<div class="group" data-group="' + gi + '"><h3>' + esc(g.name) +
+        ' <span class="g-count" data-gcount></span></h3><ul class="items">';
+      g.items.forEach(function(it, ii){
+        var id = "c" + (ci+1) + "-g" + (gi+1) + "-i" + (ii+1);
+        groupsHtml += '<li class="item" data-id="' + id + '" data-type="' + it[1] + '">' +
+          '<label><input type="checkbox" id="' + id + '" aria-label="' + esc(it[0]) + '">' +
+          '<span class="txt">' + esc(it[0]) + '</span>' +
+          '<span class="tag ' + it[1].toLowerCase() + '">' + (it[1]==="E" ? "ESSENTIAL" : "SUPPLEMENTARY") + '</span>' +
+          '</label></li>';
+      });
+      groupsHtml += "</ul></div>";
+    });
+
+    sec.innerHTML =
+      '<div class="ch-head"><div class="ch-head-main">' +
+        '<div class="ch-num">' + String(ci+1).padStart(2,"0") + '</div>' +
+        '<div class="ch-titlebox"><h2>' + esc(ch.title) + '</h2><p class="ch-focus">' + esc(ch.focus) + '</p>' +
+        '<div class="ch-meta">' +
+          '<span class="pill">Suggested time <b>' + ch.time + '</b></span>' +
+          '<span class="pill">Board weightage <b>≈ ' + ch.marks + ' marks</b></span>' +
+          '<span class="pill"><b>' + chEss + '</b> essential · <b>' + (chTotal-chEss) + '</b> supplementary</span>' +
+          '<span class="pill count" data-chcount>0 / ' + chTotal + ' done · 0%</span>' +
+        '</div></div>' +
+        '<div class="ch-actions">' +
+          '<button type="button" class="mini-btn" data-act="toggle" aria-expanded="true">Collapse</button>' +
+          '<button type="button" class="mini-btn" data-act="all">Tick all</button>' +
+          '<button type="button" class="mini-btn" data-act="clear">Clear</button>' +
+        '</div>' +
+      '</div><div class="ch-bar"><div class="ch-bar-fill" data-chbar></div></div></div>' +
+      '<div class="ch-body">' + groupsHtml + '</div>';
+    main.appendChild(sec);
+    chapterEls.push({sec:sec, total:chTotal, essential:chEss, hours:ch.hours, title:ch.title});
+
+    var db = document.createElement("button");
+    db.type = "button";
+    db.innerHTML = (ci+1) + '<span class="dot"></span>';
+    db.title = "Chapter " + (ci+1) + ": " + ch.title;
+    db.setAttribute("aria-label", "Go to chapter " + (ci+1) + ": " + ch.title);
+    db.addEventListener("click", function(){
+      sec.classList.remove("collapsed");
+      syncToggleBtn(sec);
+      sec.scrollIntoView({behavior: reducedMotion() ? "auto" : "smooth", block:"start"});
+    });
+    dock.appendChild(db);
+    chapterEls[ci].dockBtn = db;
+
+    sec.querySelectorAll(".item").forEach(function(li){
+      var input = li.querySelector("input");
+      itemEls[li.dataset.id] = {li:li, input:input, chapter:ci, type:li.dataset.type,
+        text: li.querySelector(".txt").textContent.toLowerCase()};
+      input.addEventListener("change", function(){
+        if(input.checked) checked[li.dataset.id] = true; else delete checked[li.dataset.id];
+        li.classList.toggle("done", input.checked);
+        saveProgress();
+        update(); applyFilter();
+      });
+    });
+
+    sec.querySelector('[data-act="toggle"]').addEventListener("click", function(){
+      sec.classList.toggle("collapsed"); syncToggleBtn(sec);
+    });
+    sec.querySelector('[data-act="all"]').addEventListener("click", function(){ setChapter(ci, true); });
+    sec.querySelector('[data-act="clear"]').addEventListener("click", function(){ setChapter(ci, false); });
+
+    sec.addEventListener("pointermove", function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty("--mx", ((e.clientX-r.left)/r.width*100) + "%");
+      sec.style.setProperty("--my", ((e.clientY-r.top)/r.height*100) + "%");
+    });
+  });
+}
+
+function syncToggleBtn(sec){
+  var btn = sec.querySelector('[data-act="toggle"]');
+  var collapsed = sec.classList.contains("collapsed");
+  btn.textContent = collapsed ? "Expand" : "Collapse";
+  btn.setAttribute("aria-expanded", String(!collapsed));
+}
+
+function setChapter(ci, value){
+  Object.keys(itemEls).forEach(function(id){
+    var rec = itemEls[id];
+    if(rec.chapter !== ci) return;
+    rec.input.checked = value;
+    rec.li.classList.toggle("done", value);
+    if(value) checked[id] = true; else delete checked[id];
+  });
+  saveProgress();
+  update(); applyFilter();
+  toast(value ? "Chapter " + (ci+1) + " fully ticked." : "Chapter " + (ci+1) + " cleared.");
+}
+
+function counts(){
+  var done = 0, essDone = 0, chaptersDone = 0, hoursLeft = 0;
+  var perChapter = chapterEls.map(function(){ return 0; });
+  Object.keys(checked).forEach(function(id){
+    var rec = itemEls[id]; if(!rec) return;
+    done++; perChapter[rec.chapter]++;
+    if(rec.type === "E") essDone++;
+  });
+  chapterEls.forEach(function(ch, ci){
+    if(perChapter[ci] === ch.total) chaptersDone++;
+    hoursLeft += ch.hours * (1 - perChapter[ci]/ch.total);
+  });
+  return {done:done, essDone:essDone, chaptersDone:chaptersDone, hoursLeft:hoursLeft, perChapter:perChapter};
+}
+
+var RING_C = 2 * Math.PI * 62;
+function update(){
+  var c = counts();
+  var pct = totalItems ? Math.round(c.done/totalItems*100) : 0;
+  $("overallPct").textContent = pct + "%";
+  $("statDone").textContent = c.done + " / " + totalItems;
+  $("statEssential").textContent = c.essDone + " / " + totalEssential;
+  $("statChapters").textContent = c.chaptersDone + " / 10";
+  $("statTime").textContent = c.hoursLeft < 0.5 ? "0 hrs" : "≈ " + Math.round(c.hoursLeft) + " hrs";
+  $("barFill").style.width = pct + "%";
+  $("barTrack").setAttribute("aria-valuenow", pct);
+  var ring = $("ringFg");
+  ring.style.strokeDasharray = RING_C;
+  ring.style.strokeDashoffset = RING_C * (1 - (totalItems ? c.done/totalItems : 0));
+
+  var msg;
+  if(c.done === 0) msg = "<strong>Start with Chapter 1.</strong> One honest tick at a time.";
+  else if(pct < 25) msg = "<strong>Momentum building.</strong> Keep the essential topics first in every chapter.";
+  else if(pct < 50) msg = "<strong>Quarter-plus done.</strong> Mix in previous-year questions as you finish each chapter.";
+  else if(pct < 75) msg = "<strong>Past halfway.</strong> Start timed revision of the early chapters alongside new ones.";
+  else if(pct < 100) msg = "<strong>Final stretch.</strong> Supplementary topics and full-paper mocks now.";
+  else msg = "<strong>Syllabus complete.</strong> Now it is only revision, PYQs and mock papers. Go get those marks.";
+  $("barMsg").innerHTML = msg;
+
+  chapterEls.forEach(function(ch, ci){
+    var d = c.perChapter[ci], p = Math.round(d/ch.total*100);
+    ch.sec.querySelector("[data-chcount]").textContent = d + " / " + ch.total + " done · " + p + "%";
+    ch.sec.querySelector("[data-chbar]").style.width = p + "%";
+    ch.sec.classList.toggle("done", d === ch.total);
+    ch.dockBtn.classList.toggle("complete", d === ch.total);
+    ch.dockBtn.classList.toggle("partial", d > 0 && d < ch.total);
+    ch.sec.querySelectorAll(".group").forEach(function(g){
+      var items = g.querySelectorAll(".item"), gd = 0;
+      items.forEach(function(li){ if(checked[li.dataset.id]) gd++; });
+      g.querySelector("[data-gcount]").textContent = gd + "/" + items.length;
+    });
+  });
+}
+
+function applyFilter(){
+  var anyVisible = false;
+  chapterEls.forEach(function(ch){
+    var chVisible = false;
+    ch.sec.querySelectorAll(".group").forEach(function(g){
+      var gVisible = false;
+      g.querySelectorAll(".item").forEach(function(li){
+        var rec = itemEls[li.dataset.id];
+        var isDone = !!checked[li.dataset.id];
+        var show = true;
+        if(filter === "E" || filter === "S") show = rec.type === filter;
+        else if(filter === "remaining") show = !isDone;
+        else if(filter === "done") show = isDone;
+        if(show && query) show = rec.text.indexOf(query) !== -1;
+        li.style.display = show ? "" : "none";
+        if(show) gVisible = true;
+      });
+      g.style.display = gVisible ? "" : "none";
+      if(gVisible) chVisible = true;
+    });
+    ch.sec.style.display = chVisible ? "" : "none";
+    if(chVisible) anyVisible = true;
+  });
+  $("emptyState").classList.toggle("show", !anyVisible);
+}
+
+/* ---------- toast ---------- */
+var toastTimer = null;
+function toast(text){
+  var t = $("toast"); t.textContent = text; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3200);
+}
+
+function reducedMotion(){
+  return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+/* ---------- controls ---------- */
+function wireControls(){
+  $("filterSeg").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-filter]"); if(!btn) return;
+    filter = btn.dataset.filter;
+    this.querySelectorAll("button").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b === btn));
+    });
+    applyFilter();
+  });
+  $("searchInput").addEventListener("input", function(){
+    query = this.value.trim().toLowerCase(); applyFilter();
+  });
+  $("expandBtn").addEventListener("click", function(){
+    chapterEls.forEach(function(ch){ ch.sec.classList.remove("collapsed"); syncToggleBtn(ch.sec); });
+  });
+  $("collapseBtn").addEventListener("click", function(){
+    chapterEls.forEach(function(ch){ ch.sec.classList.add("collapsed"); syncToggleBtn(ch.sec); });
+    window.scrollTo({top:0, behavior: reducedMotion() ? "auto" : "smooth"});
+  });
+
+  var modal = $("resetModal");
+  $("resetBtn").addEventListener("click", function(){
+    var c = counts();
+    $("resetText").textContent = c.done === 0
+      ? "There are no ticks to clear yet — your checklist is already at zero."
+      : "All " + c.done + " ticked subtopics across the 10 chapters will be cleared, including the progress saved in this browser. Export your progress first if you want a backup.";
+    modal.classList.add("show");
+    $("resetCancel").focus();
+  });
+  $("resetCancel").addEventListener("click", function(){ modal.classList.remove("show"); });
+  modal.addEventListener("click", function(e){ if(e.target === modal) modal.classList.remove("show"); });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") modal.classList.remove("show");
+  });
+  $("resetConfirm").addEventListener("click", function(){
+    checked = {};
+    clearSavedProgress();
+    Object.keys(itemEls).forEach(function(id){
+      itemEls[id].input.checked = false;
+      itemEls[id].li.classList.remove("done");
+    });
+    modal.classList.remove("show");
+    update(); applyFilter();
+    toast("Progress reset. Fresh start — Chapter 1 awaits.");
+  });
+
+  $("exportBtn").addEventListener("click", function(){
+    var c = counts();
+    var payload = {
+      app: "Class 12 CBSE Chemistry Syllabus Checklist",
+      exportedAt: new Date().toISOString(),
+      completed: c.done, total: totalItems,
+      percent: totalItems ? Math.round(c.done/totalItems*100) : 0,
+      checkedIds: Object.keys(checked).sort()
+    };
+    var blob = new Blob([JSON.stringify(payload, null, 2)], {type:"application/json"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "chemistry-syllabus-progress.json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+    toast("Progress exported — " + c.done + " of " + totalItems + " subtopics saved to file.");
+  });
+
+  $("importBtn").addEventListener("click", function(){ $("importFile").click(); });
+  $("importFile").addEventListener("change", function(){
+    var file = this.files && this.files[0];
+    this.value = "";
+    if(!file) return;
+    var reader = new FileReader();
+    reader.onload = function(){
+      try{
+        var data = JSON.parse(reader.result);
+        var ids = Array.isArray(data) ? data : data.checkedIds;
+        if(!Array.isArray(ids)) throw new Error("bad file");
+        checked = {};
+        var applied = 0;
+        ids.forEach(function(id){ if(itemEls[id]){ checked[id] = true; applied++; } });
+        Object.keys(itemEls).forEach(function(id){
+          var on = !!checked[id];
+          itemEls[id].input.checked = on;
+          itemEls[id].li.classList.toggle("done", on);
+        });
+        saveProgress();
+        update(); applyFilter();
+        toast("Progress imported — " + applied + " subtopics ticked.");
+      }catch(err){
+        toast("That file could not be read. Import a progress file exported from this checklist.");
+      }
+    };
+    reader.readAsText(file);
+  });
+
+  $("copyBtn").addEventListener("click", function(){
+    var c = counts();
+    var pct = totalItems ? Math.round(c.done/totalItems*100) : 0;
+    var lines = ["Class 12 CBSE Chemistry — syllabus progress: " + pct + "% (" + c.done + "/" + totalItems + " subtopics, " +
+      c.essDone + "/" + totalEssential + " essential)"];
+    chapterEls.forEach(function(ch, ci){
+      lines.push((ci+1) + ". " + ch.title + " — " + c.perChapter[ci] + "/" + ch.total +
+        " (" + Math.round(c.perChapter[ci]/ch.total*100) + "%)");
+    });
+    var text = lines.join("\n");
+    function done(){ toast("Summary copied to clipboard."); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+
+  var dash = $("dash");
+  dash.addEventListener("pointermove", function(e){
+    var r = dash.getBoundingClientRect();
+    dash.style.setProperty("--mx", ((e.clientX-r.left)/r.width*100) + "%");
+    dash.style.setProperty("--my", ((e.clientY-r.top)/r.height*100) + "%");
+  });
+}
+function fallbackCopy(text){
+  var ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  ta.remove();
+}
+
+/* ---------- reveal + dock active state ---------- */
+function wireObservers(){
+  if(!("IntersectionObserver" in window) || reducedMotion()){
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold: 0.04});
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  }
+  if("IntersectionObserver" in window){
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          chapterEls.forEach(function(ch){
+            ch.dockBtn.classList.toggle("active", ch.sec === en.target);
+          });
+        }
+      });
+    }, {rootMargin: "-30% 0px -55% 0px"});
+    chapterEls.forEach(function(ch){ io2.observe(ch.sec); });
+  }
+}
+
+/* ---------- particle field (vgpu-style backdrop) ---------- */
+function particles(){
+  var canvas = $("particles"), ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  var W, H, pts = [], raf = null;
+  var COLORS = ["46,230,184","25,184,214","155,123,255","255,201,77"];
+  function resize(){
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    var n = Math.min(110, Math.floor(W * H / 16000));
+    pts = [];
+    for(var i=0;i<n;i++){
+      pts.push({x:Math.random()*W, y:Math.random()*H,
+        vx:(Math.random()-.5)*.32, vy:(Math.random()-.5)*.32,
+        r:Math.random()*1.7+.5, c:COLORS[i%COLORS.length], a:Math.random()*.55+.2});
+    }
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){
+      var p = pts[i];
+      p.x += p.vx; p.y += p.vy;
+      if(p.x<0) p.x=W; if(p.x>W) p.x=0; if(p.y<0) p.y=H; if(p.y>H) p.y=0;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle = "rgba(" + p.c + "," + p.a + ")"; ctx.fill();
+    }
+    for(var a=0;a<pts.length;a++) for(var b=a+1;b<pts.length;b++){
+      var dx=pts[a].x-pts[b].x, dy=pts[a].y-pts[b].y, d=dx*dx+dy*dy;
+      if(d<12100){
+        ctx.beginPath(); ctx.moveTo(pts[a].x,pts[a].y); ctx.lineTo(pts[b].x,pts[b].y);
+        ctx.strokeStyle = "rgba(46,230,184," + (0.10*(1-d/12100)) + ")";
+        ctx.lineWidth = 1; ctx.stroke();
+      }
+    }
+    raf = requestAnimationFrame(draw);
+  }
+  resize();
+  window.addEventListener("resize", resize);
+  if(reducedMotion()){ draw(); cancelAnimationFrame(raf); return; }
+  draw();
+  document.addEventListener("visibilitychange", function(){
+    if(document.hidden){ cancelAnimationFrame(raf); raf=null; }
+    else if(!raf){ draw(); }
+  });
+}
+
+build();
+restoreProgress();
+wireControls();
+update();
+applyFilter();
+wireObservers();
+particles();
+</script>
+</body>
+</html>
