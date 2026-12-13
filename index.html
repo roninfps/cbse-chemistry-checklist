@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Detailed interactive Class 12 CBSE Chemistry syllabus completion checklist — 10 chapters, topic by topic.">
+<meta name="description" content="Detailed interactive Class 12 CBSE Chemistry syllabus completion checklist for session 2026-27 — 10 chapters, topic by topic.">
 <link rel="icon" href="data:,">
-<title>Class 12 CBSE Chemistry Syllabus Checklist</title>
+<title>Class 12 CBSE Chemistry Syllabus Checklist 2026-27</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -63,6 +63,17 @@ h1 .grad{background:linear-gradient(92deg,var(--teal),var(--teal2) 45%,var(--vio
   padding:2px 8px;border-radius:999px;vertical-align:2px;white-space:nowrap}
 .tag.e{color:#06251c;background:var(--teal)}
 .tag.s{color:var(--gold);border:1px solid rgba(255,201,77,.55);background:rgba(255,201,77,.08)}
+
+/* ---------- 2026-27 update note ---------- */
+.update-note{margin-top:22px;background:rgba(255,201,77,.07);border:1px solid rgba(255,201,77,.38);
+  border-radius:var(--radius);padding:18px 20px;backdrop-filter:blur(12px)}
+.update-note h2{font-family:"Sora",sans-serif;font-size:1.08rem;margin:0 0 8px}
+.update-note h2 .tag{margin-left:6px}
+.update-note p{color:var(--muted);margin:0 0 8px;font-size:.94rem}
+.update-note ul{margin:6px 0 0;padding-left:20px;color:var(--muted);font-size:.94rem}
+.update-note li{margin:4px 0}
+.update-note b,.update-note strong{color:var(--ink)}
+.update-note a{font-weight:700}
 
 /* ---------- dashboard ---------- */
 .dash{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
@@ -228,14 +239,23 @@ footer{color:var(--faint);font-size:.86rem;text-align:center;padding:30px 12px 6
 
 <div class="wrap">
   <header class="hero">
-    <p class="eyebrow">CBSE Class 12 · Chemistry · Board Revision Tracker</p>
+    <p class="eyebrow">CBSE Class 12 · Chemistry (043) · Session 2026-27 · Board Revision Tracker</p>
     <h1>Tick the syllabus. <span class="grad">Own the paper.</span></h1>
-    <p class="lede">Every chapter of the current CBSE / NCERT Class 12 Chemistry syllabus, broken into broad topics and detailed subtopics — concepts, formulas, derivations, named reactions, mechanisms, numericals, distinguishing tests and the exceptions examiners love. Tick each subtopic only when you can recall and apply it without looking.</p>
+    <p class="lede">Every chapter of the CBSE Class 12 Chemistry syllabus for session 2026-27 (rationalised NCERT), broken into broad topics and detailed subtopics — concepts, formulas, derivations, named reactions, mechanisms, numericals, distinguishing tests and the exceptions examiners love. Tick each subtopic only when you can recall and apply it without looking.</p>
     <div class="legend">
       <span><span class="tag e">ESSENTIAL</span> <b>Board core</b> — finish these first, in every chapter.</span>
       <span><span class="tag s">SUPPLEMENTARY</span> <b>Revision stretch</b> — exceptions, extra conversions and drill work for full marks.</span>
     </div>
   </header>
+
+  <section class="update-note reveal" aria-label="What changed for 2026-27">
+    <h2>Updated for 2026-27 <span class="tag s">CBSE CURRICULUM 043</span></h2>
+    <p>Checked against the official <a href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf" target="_blank" rel="noopener">CBSE Chemistry (043) curriculum for 2026-27</a>. <strong>No chapter or topic was deleted</strong> from the 10 theory units, and the <strong>marks are unchanged</strong> (70-mark theory: Electrochemistry 9, Aldehydes/Ketones/Acids 8, five units 7 each, three units 6 each). Your saved ticks are untouched — new subtopics were only added.</p>
+    <ul>
+      <li><b>Added to match the 2026-27 topic list:</b> hormones (Biomolecules), bonding in metal carbonyls (Coordination Compounds), polyhalogen compounds (Haloalkanes &amp; Haloarenes), commercially important alcohols (Alcohols, Phenols &amp; Ethers), applications of d- and f-block elements, and uses of aldehydes, ketones &amp; carboxylic acids.</li>
+      <li><b>New in 2026-27 — formative-only topics:</b> Surface Chemistry (adsorption, colloids, emulsions), General Principles &amp; Processes of Isolation of Elements, Polymers, and Chemistry in Everyday Life are in the syllabus but <strong>assessed only formatively by your school — they carry no marks in the 70-mark board theory paper</strong>, so they are listed here for school work and kept out of the tick counters. (Surface-chemistry experiments still appear in the 30-mark practical.)</li>
+    </ul>
+  </section>
 
   <section class="dash reveal" id="dash" aria-label="Overall progress">
     <div class="dash-top">
@@ -300,7 +320,7 @@ footer{color:var(--faint);font-size:.86rem;text-align:center;padding:30px 12px 6
   </div>
 
   <footer>
-    Built on the current rationalised NCERT Class 12 Chemistry textbook and CBSE syllabus — deleted / out-of-syllabus topics are excluded.
+    Built on the CBSE Class 12 Chemistry (043) syllabus for session 2026-27 and the rationalised NCERT textbook — deleted / out-of-syllabus topics are excluded, and the four formative-only topics carry no board theory marks.
     Chapter marks shown are the usual approximate CBSE theory weightage (70-mark paper) and can shift slightly year to year.
     Suggested times assume a first proper pass with NCERT examples, in-text questions, exercises and previous-year questions.
   </footer>
@@ -515,7 +535,8 @@ var CHAPTERS = [
    ["Colour and magnetic behaviour of lanthanoid ions (unpaired 4f electrons)","S"],
    ["Actinoids: +3 and higher states (+4, +5, +6, +7), greater range than lanthanoids — 5f vs 4f energy gap reason","E"],
    ["Actinoid contraction; lanthanoids vs actinoids comparison table","E"],
-   ["Applications: lanthanoid alloys (mischmetal), actinoids as nuclear fuels (qualitative)","S"]]},
+   ["Applications: lanthanoid alloys (mischmetal), actinoids as nuclear fuels (qualitative)","S"],
+   ["Applications of d- and f-block elements: steel & alloy steels, catalysts (Fe, V₂O₅, Ni, Pt), TiO₂ pigment, KMnO₄/K₂Cr₂O₇ as oxidants, mischmetal & nuclear fuels","E"]]},
   {name:"Board drill", items:[
    ["NCERT in-text “explain why” questions — written answers, not just read","S"],
    ["NCERT exercise — full set, especially magnetic moment and E° reasoning","S"],
@@ -560,7 +581,10 @@ var CHAPTERS = [
    ["Spectrochemical series: I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CN⁻ < CO","E"],
    ["Strong-field vs weak-field ligands; pairing energy P vs Δo decides low / high spin (d⁴–d⁷)","E"],
    ["Electronic configurations t2g/eg filling for d¹–d¹⁰ in strong and weak octahedral fields; unpaired electrons","E"],
-   ["Square planar splitting idea and why d⁸ Ni²⁺/Pt²⁺ with strong ligands is diamagnetic dsp²","S"]]},
+   ["Square planar splitting idea and why d⁸ Ni²⁺/Pt²⁺ with strong ligands is diamagnetic dsp²","S"],
+   ["Bonding in metal carbonyls: CO donates σ electron pair to metal and metal back-donates d-electrons into CO π* orbitals (synergic bonding) — why M–C bond strengthens and C–O bond weakens","E"],
+   ["Structures of Ni(CO)₄ (tetrahedral, sp³, diamagnetic) and Fe(CO)₅ (trigonal bipyramidal, dsp³); Cr(CO)₆ octahedral — oxidation state of metal is zero in each","E"],
+   ["Why CO is a strong-field ligand (π-acceptor) and causes pairing — link to spectrochemical series position","S"]]},
   {name:"Colour, magnetism, stability & applications", items:[
    ["Colour from d–d transition: absorbed colour vs observed complementary colour; [Ti(H₂O)₆]³⁺ violet explanation","E"],
    ["Magnetic moment μ = √[n(n+2)] BM for complexes; predicting para/diamagnetic from CFT filling","E"],
@@ -603,13 +627,17 @@ var CHAPTERS = [
    ["Quaternary structure: subunit assembly (haemoglobin, 4 subunits)","E"],
    ["Denaturation: heat / pH destroys 2°/3° structure, primary intact; egg-white coagulation, curdling of milk","E"],
    ["Protein functions list: enzymes, hormones (insulin), structural, transport, antibodies","S"]]},
-  {name:"Enzymes & vitamins", items:[
+  {name:"Enzymes, vitamins & hormones", items:[
    ["Enzymes: biocatalysts, specificity, lock-and-key idea, optimum temperature / pH, examples (maltase, invertase, zymase)","E"],
    ["Vitamins: fat-soluble A, D, E, K vs water-soluble B-group and C; storage difference","E"],
    ["Vitamin A (retinol) — xerophthalmia / night blindness; sources","E"],
    ["Vitamin B₁ thiamine — beri-beri; B₂ riboflavin — cheilosis; B₆ — convulsions; B₁₂ — pernicious anaemia","E"],
    ["Vitamin C ascorbic acid — scurvy; Vitamin D calciferol — rickets / osteomalacia; Vitamin K — blood clotting; Vitamin E — antioxidant / fertility","E"],
-   ["Full vitamin table: name, solubility, deficiency disease, source — one-mark ready","E"]]},
+   ["Full vitamin table: name, solubility, deficiency disease, source — one-mark ready","E"],
+   ["Hormones: chemical messengers secreted by endocrine glands into blood; imbalance causes disease (diabetes — insulin deficiency)","E"],
+   ["Insulin & glucagon (pancreas, blood-glucose control), thyroxine (iodine-containing, metabolism), adrenaline (stress response)","E"],
+   ["Steroid hormones: sex hormones (testosterone, estradiol/progesterone) and adrenal cortex hormones (cortisol-type) — functions in brief","E"],
+   ["Hormone classification idea: peptide/protein hormones (insulin), amine hormones (adrenaline, thyroxine), steroid hormones","S"]]},
   {name:"Nucleic acids", items:[
    ["Nucleic acids: polynucleotides; nucleotide = base + pentose sugar + phosphate; nucleoside = base + sugar","E"],
    ["Bases: purines (adenine, guanine) and pyrimidines (cytosine, thymine in DNA; uracil in RNA)","E"],
@@ -652,7 +680,7 @@ var CHAPTERS = [
    ["Grignard reagent: R–X + Mg / dry ether → RMgX; reactivity order RI > RBr > RCl; moisture sensitivity","E"],
    ["Wurtz reaction: 2R–X + Na / dry ether → R–R; limitation with two different halides (mixture)","E"],
    ["Wurtz–Fittig and Fittig reactions for haloarenes","S"]]},
-  {name:"Haloarenes", items:[
+  {name:"Haloarenes & polyhalogen compounds", items:[
    ["Preparation: electrophilic halogenation of benzene (Cl₂/FeCl₃, Br₂/FeBr₃) with directing logic","E"],
    ["Sandmeyer reaction: aniline → diazonium → chlorobenzene / bromobenzene (CuCl/HCl, CuBr/HBr)","E"],
    ["Gattermann reaction (Cu powder / HCl) and iodobenzene via KI; fluorobenzene via Balz–Schiemann (diazonium tetrafluoroborate, heat)","E"],
@@ -661,7 +689,11 @@ var CHAPTERS = [
    ["Dow’s process: chlorobenzene + aq. NaOH, 623 K, 300 atm → phenol (extreme conditions prove low reactivity)","E"],
    ["Electrophilic substitution in chlorobenzene: o/p-directing but deactivating — halogenation, nitration, sulphonation, Friedel–Crafts with products","E"],
    ["Why –Cl is o/p-directing despite −I effect: +R donation wins for orientation, −I wins for rate","E"],
-   ["Benzylic vs vinylic/aryl halide reactivity contrast in SN reactions","S"]]},
+   ["Benzylic vs vinylic/aryl halide reactivity contrast in SN reactions","S"],
+   ["Polyhalogen compounds: chloroform CHCl₃ — uses (solvent, earlier anaesthetic), storage in dark/full bottles, oxidation to poisonous phosgene COCl₂","E"],
+   ["Iodoform CHI₃ — antiseptic action (liberates I₂), yellow solid; carbon tetrachloride CCl₄ — solvent/fire extinguisher, ozone-depleting and toxic","E"],
+   ["Freons (CFCs, e.g. CCl₂F₂) — refrigerants/aerosol propellants, very stable, deplete ozone layer; DDT — insecticide, persistent, banned/restricted for environmental harm","E"],
+   ["Why polyhalogen compounds are chemically inert yet environmentally harmful (stability = persistence)","S"]]},
   {name:"Board drill & conversions", items:[
    ["Conversions: alcohol → halide → alcohol / alkene / ether / nitrile / amine chains","S"],
    ["NCERT exercise — full set, especially mechanism and reactivity-order questions","S"],
@@ -751,7 +783,9 @@ var CHAPTERS = [
    ["Dehydration: conc. H₂SO₄, 443 K → alkene (Saytzeff); 413 K with excess alcohol → ether; ease order 3° > 2° > 1°","E"],
    ["Oxidation: 1° → aldehyde (PCC, controlled) → carboxylic acid (strong oxidant); 2° → ketone; 3° resists oxidation","E"],
    ["Oxidising agents table: PCC, CrO₃, KMnO₄, K₂Cr₂O₇/H⁺, Cu/573 K dehydrogenation (1° → aldehyde, 2° → ketone, 3° → alkene)","E"],
-   ["Distinguishing 1° / 2° / 3° alcohols: Lucas test + oxidation products","E"]]},
+   ["Distinguishing 1° / 2° / 3° alcohols: Lucas test + oxidation products","E"],
+   ["Commercially important alcohols: methanol (wood spirit) — solvent, formaldehyde manufacture, antifreeze; highly poisonous, causes blindness","E"],
+   ["Ethanol — solvent, beverages, fuel blending, antiseptic; denatured alcohol (methanol/pyridine added to make it unfit for drinking)","E"]]},
   {name:"Chemical reactions of phenols", items:[
    ["Electrophilic substitution: phenol strongly activating, o/p-directing (resonance structures)","E"],
    ["Bromination: Br₂ water → 2,4,6-tribromophenol (white ppt, test for phenol); Br₂/CS₂ low temp → p-bromophenol major","E"],
@@ -833,7 +867,8 @@ var CHAPTERS = [
    ["Conversions: benzene → benzaldehyde / acetophenone / benzoic acid; toluene → benzoic acid; ethanol → propanoic acid type chains","S"],
    ["NCERT exercise — full set, especially structure-deduction (molecular formula + test results) questions","S"],
    ["Previous-year questions (2023–2026): aldol/Cannizzaro products, acidity orders, conversions","S"],
-   ["Named-reaction card: Rosenmund, Stephen, DIBAL-H, Gattermann–Koch, Etard, Clemmensen, Wolff–Kishner, aldol, Cannizzaro, HVZ","S"]]}]}
+   ["Named-reaction card: Rosenmund, Stephen, DIBAL-H, Gattermann–Koch, Etard, Clemmensen, Wolff–Kishner, aldol, Cannizzaro, HVZ","S"],
+   ["Uses: methanal (formalin preservative, Bakelite/resins), ethanal, benzaldehyde (perfumes, dyes), acetone (solvent, nail-polish remover), acetic acid (vinegar, esters), benzoic acid (food preservative as sodium benzoate)","E"]]}]}
 ];
 
 /* ---------- state ---------- */
